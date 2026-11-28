@@ -125,6 +125,10 @@ jobs:
         shell: pwsh
         run: pwsh -File eng/Generate-PackageCatalog.ps1
 
+      - name: Enforce SQL provider transfer publication hold
+        shell: pwsh
+        run: pwsh -File eng/Test-ProviderTransferPublicationHold.ps1
+
       - name: Pack publishable packages
         shell: pwsh
         run: pwsh -File eng/Pack-PublicPackages.ps1 -Configuration Release -OutputPath ./nupkgs -PublishableOnly
