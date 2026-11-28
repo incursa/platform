@@ -37,7 +37,15 @@
     <Project Path="src/Incursa.Platform.Modularity.Razor/Incursa.Platform.Modularity.Razor.csproj" />
     <Project Path="src/Incursa.Platform.Webhooks.AspNetCore/Incursa.Platform.Webhooks.AspNetCore.csproj" />
   </Folder>
+  <Folder Name="/src/providers/">
+    <Project Path="src/Incursa.Platform.InMemory/Incursa.Platform.InMemory.csproj" />
+    <Project Path="src/Incursa.Platform.Postgres/Incursa.Platform.Postgres.csproj" />
+    <Project Path="src/Incursa.Platform.SqlServer/Incursa.Platform.SqlServer.csproj" />
+  </Folder>
   <Folder Name="/tests/">
+    <Project Path="tests/Incursa.Platform.InMemory.Tests/Incursa.Platform.InMemory.Tests.csproj" />
+    <Project Path="tests/Incursa.Platform.Postgres.Tests/Incursa.Platform.Postgres.Tests.csproj" />
+    <Project Path="tests/Incursa.Platform.SqlServer.Tests/Incursa.Platform.SqlServer.Tests.csproj" />
     <Project Path="tests/Incursa.Prose.Cli.Tests/Incursa.Prose.Cli.Tests.csproj" />
     <Project Path="tests/Incursa.Platform.Access.AspNetCore.Tests/Incursa.Platform.Access.AspNetCore.Tests.csproj" />
     <Project Path="tests/Incursa.Platform.Audit.Tests/Incursa.Platform.Audit.Tests.csproj" />
@@ -52,6 +60,9 @@
     <Project Path="tests/Incursa.Platform.Webhooks.Tests/Incursa.Platform.Webhooks.Tests.csproj" />
   </Folder>
   <Folder Name="/tools/" />
+  <Folder Name="/tools/migrations/">
+    <Project Path="tools/migrations/src/Incursa.Platform.SchemaMigrations.Cli/Incursa.Platform.SchemaMigrations.Cli.csproj" />
+  </Folder>
   <Folder Name="/tools/prose/">
     <Project Path="tools/prose/src/Incursa.Prose.Cli/Incursa.Prose.Cli.csproj" />
   </Folder>
