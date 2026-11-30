@@ -25,5 +25,6 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+    <None Include="..\..\..\..\assets\nuget_logo.png" Pack="true" PackagePath="\" />
   </ItemGroup>
 </Project>
