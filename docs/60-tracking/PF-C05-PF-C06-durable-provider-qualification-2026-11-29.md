@@ -6,6 +6,23 @@ date: 2026-11-29
 
 # PF-C05 and PF-C06 durable provider qualification
 
+## Connected PostgreSQL update — 2026-11-30
+
+PF-C20 provisioned the isolated reusable `postgres-test` VM and removed the
+PostgreSQL endpoint blocker described in this 2026-11-29 snapshot. The complete
+PostgreSQL provider test project passed 240 tests with one declared skip; the
+PR #143 durable commit-boundary filter passed 2/2; the dedicated migration
+identity succeeded; runtime DDL failed as required; and the standalone runner
+proved two independent worker processes, restart recovery, forced connection
+loss, and uncertain commit acknowledgement with a retained authoritative row.
+
+Exact infrastructure and evidence receipts are in
+[`PF-C20-postgres-test-evidence-2026-11-30.md`](PF-C20-postgres-test-evidence-2026-11-30.md).
+SQL Server connected qualification, provider publication/authority transfer,
+consumer cutover, PF-G3, production deployment, and ERP adoption remain
+separate gates. Statements below that say no PostgreSQL endpoint was available
+describe only the original 2026-11-29 execution.
+
 ## Disposition
 
 The independently eligible source-transfer and disconnected qualification work
