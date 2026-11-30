@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T16:38:21.6265293-07:00",
+  "generatedAt": "2026-11-30T06:32:02.3859553-07:00",
   "generatedBy": "eng/Generate-PackageCatalog.ps1",
   "projects": [
     {
@@ -47,6 +47,20 @@
     {
       "projectPath": "src/Incursa.Platform.Audit/Incursa.Platform.Audit.csproj",
       "packageId": "Incursa.Platform.Audit",
+      "zone": "src",
+      "category": "capabilities",
+      "classification": "public-packable",
+      "packable": true,
+      "publishable": true,
+      "origin": {
+        "kind": "existing-repo",
+        "sourcePath": "C:/src/incursa/platform"
+      },
+      "notes": "Public capability package."
+    },
+    {
+      "projectPath": "src/Incursa.Platform.Caching/Incursa.Platform.Caching.csproj",
+      "packageId": "Incursa.Platform.Caching",
       "zone": "src",
       "category": "capabilities",
       "classification": "public-packable",
@@ -411,6 +425,20 @@
     {
       "projectPath": "tests/Incursa.Platform.Audit.Tests/Incursa.Platform.Audit.Tests.csproj",
       "packageId": "Incursa.Platform.Audit.Tests",
+      "zone": "tests",
+      "category": "tests",
+      "classification": "test-only",
+      "packable": false,
+      "publishable": false,
+      "origin": {
+        "kind": "existing-repo",
+        "sourcePath": "C:/src/incursa/platform"
+      },
+      "notes": "Automated test project."
+    },
+    {
+      "projectPath": "tests/Incursa.Platform.Caching.Tests/Incursa.Platform.Caching.Tests.csproj",
+      "packageId": "Incursa.Platform.Caching.Tests",
       "zone": "tests",
       "category": "tests",
       "classification": "test-only",

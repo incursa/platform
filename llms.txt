@@ -16,6 +16,7 @@ owner approval are evidenced.
 - `eng/`: package catalog and versioning helpers
 - `docs/`: architecture, scope boundary, and repository split records
 - `docs/60-tracking/PF-C05-PF-C06-durable-provider-qualification-2026-11-29.md`: current provider, consumer, audit, qualification, and blocker ledger
+- `docs/60-tracking/PF-C21-optional-distributed-cache-qualification-2026-11-30.md`: optional standard .NET cache profile, existing PostgreSQL/Valkey evidence, and remaining Valkey owner decisions
 - `docs/70-work/`: Workbench-managed active and completed work items; supporting specs and ADRs live under `docs/10-product/` and `docs/40-decisions/`
 - `incubating/`: preserved staging area for code not ready for the public package surface
 
@@ -56,6 +57,7 @@ Core and capabilities:
 - `src/Incursa.Platform/`
 - `src/Incursa.Platform.Access/`
 - `src/Incursa.Platform.Audit/`
+- `src/Incursa.Platform.Caching/`
 - `src/Incursa.Platform.Correlation/`
 - `src/Incursa.Platform.CustomDomains/`
 - `src/Incursa.Platform.Dns/`
