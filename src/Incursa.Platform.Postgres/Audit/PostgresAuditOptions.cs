@@ -44,6 +44,12 @@ public sealed class PostgresAuditOptions
     /// </summary>
     public string AuditAnchorsTable { get; set; } = "AuditAnchors";
 
+    /// <summary>Gets or sets the authoritative v1 envelope table name.</summary>
+    public string AuditEnvelopesTable { get; set; } = "AuditEnvelopes";
+
+    /// <summary>Gets or sets the durable projection-intent table name.</summary>
+    public string AuditProjectionIntentsTable { get; set; } = "AuditProjectionIntents";
+
     /// <summary>
     /// Gets or sets validation options for audit events.
     /// </summary>

@@ -43,6 +43,12 @@ public sealed class PostgresOperationOptions
     public string OperationEventsTable { get; set; } = "OperationEvents";
 
     /// <summary>
+    /// Gets or sets the table name for application-owned durable operation records.
+    /// Defaults to "DurableOperationRecords".
+    /// </summary>
+    public string DurableOperationRecordsTable { get; set; } = "DurableOperationRecords";
+
+    /// <summary>
     /// Gets or sets a value indicating whether database schema deployment should be performed automatically.
     /// When true, the required database schema will be created/updated on startup.
     /// Defaults to true.

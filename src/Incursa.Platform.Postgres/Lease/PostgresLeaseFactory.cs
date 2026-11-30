@@ -58,8 +58,8 @@ internal sealed class PostgresLeaseFactory : ISystemLeaseFactory
             config.GateTimeoutMs,
             finalContextJson,
             ownerToken,
-            cancellationToken,
-            logger).ConfigureAwait(false);
+            logger,
+            cancellationToken).ConfigureAwait(false);
 
         if (lease != null)
         {

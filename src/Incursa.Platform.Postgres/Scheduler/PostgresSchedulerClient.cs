@@ -276,7 +276,7 @@ internal sealed class PostgresSchedulerClient : ISchedulerClient
 
     public Task AckTimersAsync(OwnerToken ownerToken, IEnumerable<Guid> ids, CancellationToken cancellationToken)
     {
-        return ExecuteWithIdsAsync(ownerToken, ids, cancellationToken, (table, idCondition) => $"""
+        return ExecuteWithIdsAsync(ownerToken, ids, (table, idCondition) => $"""
             UPDATE {table}
             SET "StatusCode" = 2,
                 "OwnerToken" = NULL,
@@ -286,12 +286,12 @@ internal sealed class PostgresSchedulerClient : ISchedulerClient
             WHERE "OwnerToken" = @OwnerToken
                 AND "StatusCode" = 1
                 AND {idCondition};
-            """, timersTable);
+            """, timersTable, cancellationToken);
     }
 
     public Task AckJobRunsAsync(OwnerToken ownerToken, IEnumerable<Guid> ids, CancellationToken cancellationToken)
     {
-        return ExecuteWithIdsAsync(ownerToken, ids, cancellationToken, (table, idCondition) => $"""
+        return ExecuteWithIdsAsync(ownerToken, ids, (table, idCondition) => $"""
             UPDATE {table}
             SET "StatusCode" = 2,
                 "OwnerToken" = NULL,
@@ -301,12 +301,12 @@ internal sealed class PostgresSchedulerClient : ISchedulerClient
             WHERE "OwnerToken" = @OwnerToken
                 AND "StatusCode" = 1
                 AND {idCondition};
-            """, jobRunsTable);
+            """, jobRunsTable, cancellationToken);
     }
 
     public Task AbandonTimersAsync(OwnerToken ownerToken, IEnumerable<Guid> ids, CancellationToken cancellationToken)
     {
-        return ExecuteWithIdsAsync(ownerToken, ids, cancellationToken, (table, idCondition) => $"""
+        return ExecuteWithIdsAsync(ownerToken, ids, (table, idCondition) => $"""
             UPDATE {table}
             SET "StatusCode" = 0,
                 "OwnerToken" = NULL,
@@ -320,12 +320,12 @@ internal sealed class PostgresSchedulerClient : ISchedulerClient
             WHERE "OwnerToken" = @OwnerToken
                 AND "StatusCode" = 1
                 AND {idCondition};
-            """, timersTable);
+            """, timersTable, cancellationToken);
     }
 
     public Task AbandonJobRunsAsync(OwnerToken ownerToken, IEnumerable<Guid> ids, CancellationToken cancellationToken)
     {
-        return ExecuteWithIdsAsync(ownerToken, ids, cancellationToken, (table, idCondition) => $"""
+        return ExecuteWithIdsAsync(ownerToken, ids, (table, idCondition) => $"""
             UPDATE {table}
             SET "StatusCode" = 0,
                 "OwnerToken" = NULL,
@@ -339,7 +339,7 @@ internal sealed class PostgresSchedulerClient : ISchedulerClient
             WHERE "OwnerToken" = @OwnerToken
                 AND "StatusCode" = 1
                 AND {idCondition};
-            """, jobRunsTable);
+            """, jobRunsTable, cancellationToken);
     }
 
     public async Task ReapExpiredTimersAsync(CancellationToken cancellationToken)
@@ -381,9 +381,9 @@ internal sealed class PostgresSchedulerClient : ISchedulerClient
     private async Task ExecuteWithIdsAsync(
         OwnerToken ownerToken,
         IEnumerable<Guid> ids,
-        CancellationToken cancellationToken,
         Func<string, string, string> sqlBuilder,
-        string table)
+        string table,
+        CancellationToken cancellationToken)
     {
         var idList = ids.ToArray();
         if (idList.Length == 0)

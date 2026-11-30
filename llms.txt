@@ -35,6 +35,18 @@ owner approval are evidenced.
 Provider-neutral application database configurations default schema deployment
 off. Applications activate provider schemas through a dedicated migration path
 and identity; runtime identities must not receive implicit DDL capability.
+Provider runtime schema activation also fails closed unless the host explicitly
+identifies itself as `Development`; production uses the schema-migrations CLI
+and a dedicated migration identity.
+
+## Durable application commit boundary
+
+- `Incursa.Platform.Operations` owns the provider-neutral transaction-enlistable
+  operation record contract for scoped identity, versioned fingerprint, and
+  retained outcome. Product libraries retain their own domain semantics.
+- `Incursa.Platform.Audit` owns the validated `incursa.audit.v1` envelope and
+  transaction-enlistable local audit writer contract. WorkOS remains a
+  secondary projection; applications own authorization and governance policy.
 
 ## Package families retained here
 

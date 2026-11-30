@@ -35,6 +35,7 @@ internal sealed class DatabaseSchemaBackgroundService : BackgroundService
     private readonly IOptionsMonitor<PostgresAuditOptions> auditOptions;
     private readonly IOptionsMonitor<PostgresSystemLeaseOptions> systemLeaseOptions;
     private readonly DatabaseSchemaCompletion schemaCompletion;
+    private readonly IHostEnvironment? hostEnvironment;
     private readonly PlatformConfiguration? platformConfiguration;
     private readonly IPlatformDatabaseDiscovery? databaseDiscovery;
     private readonly IStartupLatch? startupLatch;
@@ -51,6 +52,7 @@ internal sealed class DatabaseSchemaBackgroundService : BackgroundService
         IOptionsMonitor<PostgresAuditOptions> auditOptions,
         IOptionsMonitor<PostgresSystemLeaseOptions> systemLeaseOptions,
         DatabaseSchemaCompletion schemaCompletion,
+        IHostEnvironment? hostEnvironment = null,
         PlatformConfiguration? platformConfiguration = null,
         IPlatformDatabaseDiscovery? databaseDiscovery = null,
         IStartupLatch? startupLatch = null)
@@ -66,6 +68,7 @@ internal sealed class DatabaseSchemaBackgroundService : BackgroundService
         this.auditOptions = auditOptions;
         this.systemLeaseOptions = systemLeaseOptions;
         this.schemaCompletion = schemaCompletion;
+        this.hostEnvironment = hostEnvironment;
         this.platformConfiguration = platformConfiguration;
         this.databaseDiscovery = databaseDiscovery;
         this.startupLatch = startupLatch;
@@ -77,6 +80,8 @@ internal sealed class DatabaseSchemaBackgroundService : BackgroundService
 
         try
         {
+            RuntimeSchemaDeploymentGuard.EnsureAllowed(hostEnvironment?.EnvironmentName);
+
             logger.LogInformation("Starting database schema deployment");
 
             var deploymentTasks = new List<Task>();
@@ -396,7 +401,8 @@ internal sealed class DatabaseSchemaBackgroundService : BackgroundService
             options.ConnectionString,
             options.SchemaName,
             options.OperationsTable,
-            options.OperationEventsTable).ConfigureAwait(false);
+            options.OperationEventsTable,
+            options.DurableOperationRecordsTable).ConfigureAwait(false);
     }
 
     private async Task DeployAuditSchemaAsync(PostgresAuditOptions options, CancellationToken cancellationToken)
@@ -409,7 +415,9 @@ internal sealed class DatabaseSchemaBackgroundService : BackgroundService
             options.ConnectionString,
             options.SchemaName,
             options.AuditEventsTable,
-            options.AuditAnchorsTable).ConfigureAwait(false);
+            options.AuditAnchorsTable,
+            options.AuditEnvelopesTable,
+            options.AuditProjectionIntentsTable).ConfigureAwait(false);
     }
 
     private async Task DeploySystemLeaseSchemaAsync(PostgresSystemLeaseOptions options, CancellationToken cancellationToken)

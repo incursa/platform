@@ -139,13 +139,15 @@ internal static class DatabaseSchemaManager
         string connectionString,
         string schemaName = "infra",
         string operationsTable = "Operations",
-        string operationEventsTable = "OperationEvents")
+        string operationEventsTable = "OperationEvents",
+        string durableOperationRecordsTable = "DurableOperationRecords")
     {
         return PostgresSchemaMigrations.ApplyOperationsAsync(
             connectionString,
             schemaName,
             operationsTable,
             operationEventsTable,
+            durableOperationRecordsTable,
             NullLogger.Instance,
             CancellationToken.None);
     }
@@ -154,13 +156,17 @@ internal static class DatabaseSchemaManager
         string connectionString,
         string schemaName = "infra",
         string auditEventsTable = "AuditEvents",
-        string auditAnchorsTable = "AuditAnchors")
+        string auditAnchorsTable = "AuditAnchors",
+        string auditEnvelopesTable = "AuditEnvelopes",
+        string auditProjectionIntentsTable = "AuditProjectionIntents")
     {
         return PostgresSchemaMigrations.ApplyAuditAsync(
             connectionString,
             schemaName,
             auditEventsTable,
             auditAnchorsTable,
+            auditEnvelopesTable,
+            auditProjectionIntentsTable,
             NullLogger.Instance,
             CancellationToken.None);
     }

@@ -33,6 +33,12 @@ public static class SqlServerSchemaMigrator
         await SqlServerSchemaMigrations
             .ApplyTenantBundleAsync(connectionString, schemaName, NullLogger.Instance, cancellationToken)
             .ConfigureAwait(false);
+        await SqlServerSchemaMigrations
+            .ApplyDurableOperationsAsync(connectionString, schemaName, NullLogger.Instance, cancellationToken)
+            .ConfigureAwait(false);
+        await SqlServerSchemaMigrations
+            .ApplyAuthoritativeAuditAsync(connectionString, schemaName, NullLogger.Instance, cancellationToken)
+            .ConfigureAwait(false);
 
         if (includeControlPlaneBundle)
         {

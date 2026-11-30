@@ -35,11 +35,11 @@ public static class PostgresSchemaMigrator
             .ConfigureAwait(false);
 
         await PostgresSchemaMigrations
-            .ApplyOperationsAsync(connectionString, schemaName, "Operations", "OperationEvents", NullLogger.Instance, cancellationToken)
+            .ApplyOperationsAsync(connectionString, schemaName, "Operations", "OperationEvents", "DurableOperationRecords", NullLogger.Instance, cancellationToken)
             .ConfigureAwait(false);
 
         await PostgresSchemaMigrations
-            .ApplyAuditAsync(connectionString, schemaName, "AuditEvents", "AuditAnchors", NullLogger.Instance, cancellationToken)
+            .ApplyAuditAsync(connectionString, schemaName, "AuditEvents", "AuditAnchors", "AuditEnvelopes", "AuditProjectionIntents", NullLogger.Instance, cancellationToken)
             .ConfigureAwait(false);
 
         if (includeControlPlaneBundle)
