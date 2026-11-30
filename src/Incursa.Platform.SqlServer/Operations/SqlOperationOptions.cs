@@ -41,4 +41,10 @@ public sealed class SqlOperationOptions
     /// Defaults to "OperationEvents".
     /// </summary>
     public string OperationEventsTable { get; set; } = "OperationEvents";
+
+    /// <summary>
+    /// Gets or sets the table name for application-owned durable operation records.
+    /// Defaults to "DurableOperationRecords".
+    /// </summary>
+    public string DurableOperationRecordsTable { get; set; } = "DurableOperationRecords";
 }

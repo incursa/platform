@@ -47,12 +47,15 @@ internal static class PostgresAuditServiceCollectionExtensions
             o.SchemaName = options.SchemaName;
             o.AuditEventsTable = options.AuditEventsTable;
             o.AuditAnchorsTable = options.AuditAnchorsTable;
+            o.AuditEnvelopesTable = options.AuditEnvelopesTable;
+            o.AuditProjectionIntentsTable = options.AuditProjectionIntentsTable;
             o.ValidationOptions = options.ValidationOptions;
             o.EnableSchemaDeployment = options.EnableSchemaDeployment;
         });
 
         services.TryAddSingleton<IAuditEventWriter, PostgresAuditEventWriter>();
         services.TryAddSingleton<IAuditEventReader, PostgresAuditEventReader>();
+        services.TryAddSingleton<ITransactionEnlistableAuditWriter, PostgresTransactionEnlistableAuditWriter>();
 
         if (options.EnableSchemaDeployment)
         {

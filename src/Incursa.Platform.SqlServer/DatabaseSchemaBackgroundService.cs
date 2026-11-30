@@ -33,6 +33,7 @@ internal sealed class DatabaseSchemaBackgroundService : BackgroundService
     private readonly IOptionsMonitor<MetricsExporterOptions> metricsOptions;
     private readonly IOptionsMonitor<SystemLeaseOptions> systemLeaseOptions;
     private readonly DatabaseSchemaCompletion schemaCompletion;
+    private readonly IHostEnvironment? hostEnvironment;
     private readonly PlatformConfiguration? platformConfiguration;
     private readonly IPlatformDatabaseDiscovery? databaseDiscovery;
     private readonly IStartupLatch? startupLatch;
@@ -47,6 +48,7 @@ internal sealed class DatabaseSchemaBackgroundService : BackgroundService
         IOptionsMonitor<MetricsExporterOptions> metricsOptions,
         IOptionsMonitor<SystemLeaseOptions> systemLeaseOptions,
         DatabaseSchemaCompletion schemaCompletion,
+        IHostEnvironment? hostEnvironment = null,
         PlatformConfiguration? platformConfiguration = null,
         IPlatformDatabaseDiscovery? databaseDiscovery = null,
         IStartupLatch? startupLatch = null)
@@ -60,6 +62,7 @@ internal sealed class DatabaseSchemaBackgroundService : BackgroundService
         this.metricsOptions = metricsOptions;
         this.systemLeaseOptions = systemLeaseOptions;
         this.schemaCompletion = schemaCompletion;
+        this.hostEnvironment = hostEnvironment;
         this.platformConfiguration = platformConfiguration;
         this.databaseDiscovery = databaseDiscovery;
         this.startupLatch = startupLatch;
@@ -71,6 +74,8 @@ internal sealed class DatabaseSchemaBackgroundService : BackgroundService
 
         try
         {
+            RuntimeSchemaDeploymentGuard.EnsureAllowed(hostEnvironment?.EnvironmentName);
+
             logger.LogInformation("Starting database schema deployment");
 
             var deploymentTasks = new List<Task>();

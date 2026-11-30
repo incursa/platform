@@ -13,6 +13,7 @@
 // limitations under the License.
 
 
+using System.Security.Cryptography;
 using Microsoft.Extensions.Logging;
 
 namespace Incursa.Platform;
@@ -63,8 +64,8 @@ internal sealed class SqlLeaseFactory : ISystemLeaseFactory
                     config.GateTimeoutMs,
                     finalContextJson,
                     ownerToken,
-                    cancellationToken,
-                    logger).ConfigureAwait(false);
+                    logger,
+                    cancellationToken).ConfigureAwait(false);
 
                 if (lease != null)
                 {
@@ -123,7 +124,7 @@ internal sealed class SqlLeaseFactory : ISystemLeaseFactory
     {
         var cappedAttempt = Math.Min(8, Math.Max(1, attempt));
         var baseMs = (int)Math.Pow(2, cappedAttempt - 1) * 200;
-        var jitter = Random.Shared.Next(0, 200);
+        var jitter = RandomNumberGenerator.GetInt32(0, 200);
         return TimeSpan.FromMilliseconds(Math.Min(5000, baseMs + jitter));
     }
 }

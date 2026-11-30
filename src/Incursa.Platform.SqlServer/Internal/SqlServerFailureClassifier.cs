@@ -143,6 +143,6 @@ internal static class SqlServerFailureClassifier
 
     private static bool ContainsIgnoreCase(string text, string value)
     {
-        return text.IndexOf(value, StringComparison.OrdinalIgnoreCase) >= 0;
+        return text.Contains(value, StringComparison.OrdinalIgnoreCase);
     }
 }

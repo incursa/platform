@@ -54,8 +54,8 @@ internal sealed class PostgresLease : ISystemLease
         double renewPercent,
         bool useGate,
         int gateTimeoutMs,
-        CancellationToken userCancellationToken,
-        ILogger logger)
+        ILogger logger,
+        CancellationToken userCancellationToken)
     {
         this.connectionString = connectionString;
         this.schemaName = schemaName;
@@ -99,8 +99,8 @@ internal sealed class PostgresLease : ISystemLease
         int gateTimeoutMs,
         string? contextJson,
         OwnerToken? ownerToken,
-        CancellationToken cancellationToken,
-        ILogger logger)
+        ILogger logger,
+        CancellationToken cancellationToken)
     {
         var token = ownerToken ?? OwnerToken.GenerateNew();
         var leaseSeconds = (int)Math.Ceiling(leaseDuration.TotalSeconds);
@@ -183,8 +183,8 @@ internal sealed class PostgresLease : ISystemLease
                 renewPercent,
                 useGate,
                 gateTimeoutMs,
-                cancellationToken,
-                logger);
+                logger,
+                cancellationToken);
         }
         catch
         {

@@ -382,6 +382,7 @@ internal static class PostgresSchemaMigrations
         string schemaName,
         string operationsTable,
         string operationEventsTable,
+        string durableOperationRecordsTable,
         ILogger? logger,
         CancellationToken cancellationToken)
     {
@@ -390,13 +391,14 @@ internal static class PostgresSchemaMigrations
             ["SchemaName"] = schemaName,
             ["OperationsTable"] = operationsTable,
             ["OperationEventsTable"] = operationEventsTable,
+            ["DurableOperationRecordsTable"] = durableOperationRecordsTable,
         };
 
         return ApplyModuleAsync(
             connectionString,
             "Operations",
             schemaName,
-            BuildJournalTableName("Operations", operationsTable, operationEventsTable),
+            BuildJournalTableName("Operations", operationsTable, operationEventsTable, durableOperationRecordsTable),
             variables,
             logger,
             cancellationToken);
@@ -407,6 +409,8 @@ internal static class PostgresSchemaMigrations
         string schemaName,
         string auditEventsTable,
         string auditAnchorsTable,
+        string auditEnvelopesTable,
+        string auditProjectionIntentsTable,
         ILogger? logger,
         CancellationToken cancellationToken)
     {
@@ -415,13 +419,15 @@ internal static class PostgresSchemaMigrations
             ["SchemaName"] = schemaName,
             ["AuditEventsTable"] = auditEventsTable,
             ["AuditAnchorsTable"] = auditAnchorsTable,
+            ["AuditEnvelopesTable"] = auditEnvelopesTable,
+            ["AuditProjectionIntentsTable"] = auditProjectionIntentsTable,
         };
 
         return ApplyModuleAsync(
             connectionString,
             "Audit",
             schemaName,
-            BuildJournalTableName("Audit", auditEventsTable, auditAnchorsTable),
+            BuildJournalTableName("Audit", auditEventsTable, auditAnchorsTable, auditEnvelopesTable, auditProjectionIntentsTable),
             variables,
             logger,
             cancellationToken);
@@ -538,6 +544,7 @@ internal static class PostgresSchemaMigrations
             ["SchemaName"] = "infra",
             ["OperationsTable"] = "Operations",
             ["OperationEventsTable"] = "OperationEvents",
+            ["DurableOperationRecordsTable"] = "DurableOperationRecords",
         };
 
         return GetModuleScriptsText("Operations", variables);
@@ -550,6 +557,8 @@ internal static class PostgresSchemaMigrations
             ["SchemaName"] = "infra",
             ["AuditEventsTable"] = "AuditEvents",
             ["AuditAnchorsTable"] = "AuditAnchors",
+            ["AuditEnvelopesTable"] = "AuditEnvelopes",
+            ["AuditProjectionIntentsTable"] = "AuditProjectionIntents",
         };
 
         return GetModuleScriptsText("Audit", variables);

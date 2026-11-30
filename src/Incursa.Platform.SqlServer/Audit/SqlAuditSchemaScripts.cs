@@ -27,17 +27,23 @@ internal static class SqlAuditSchemaScripts
     /// <param name="schemaName">Schema name.</param>
     /// <param name="auditEventsTable">Audit events table name.</param>
     /// <param name="auditAnchorsTable">Audit anchors table name.</param>
+    /// <param name="auditEnvelopesTable">Authoritative v1 envelope table name.</param>
+    /// <param name="auditProjectionIntentsTable">Projection intent table name.</param>
     /// <returns>Ordered list of scripts.</returns>
     public static List<string> GetScripts(
         string schemaName,
         string auditEventsTable,
-        string auditAnchorsTable)
+        string auditAnchorsTable,
+        string auditEnvelopesTable = "AuditEnvelopes",
+        string auditProjectionIntentsTable = "AuditProjectionIntents")
     {
         var variables = new Dictionary<string, string>(StringComparer.Ordinal)
         {
             ["SchemaName"] = schemaName,
             ["AuditEventsTable"] = auditEventsTable,
             ["AuditAnchorsTable"] = auditAnchorsTable,
+            ["AuditEnvelopesTable"] = auditEnvelopesTable,
+            ["AuditProjectionIntentsTable"] = auditProjectionIntentsTable,
         };
 
         return GetScripts(variables);

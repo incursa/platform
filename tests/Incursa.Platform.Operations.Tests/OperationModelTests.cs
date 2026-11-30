@@ -12,6 +12,7 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
+using System.Globalization;
 using Incursa.Platform.Correlation;
 using Shouldly;
 
@@ -19,6 +20,41 @@ namespace Incursa.Platform.Operations.Tests;
 
 public sealed class OperationModelTests
 {
+    /// <summary>Durable operation identity binds authority, fingerprint, and retained terminal outcome.</summary>
+    /// <intent>Protect the provider-neutral application-owned durable operation contract.</intent>
+    /// <scenario>Given a scoped operation, versioned fingerprint, and successful outcome.</scenario>
+    /// <behavior>The record retains every value without selecting product semantics or retention duration.</behavior>
+    [Fact]
+    public void DurableOperationRecord_RetainsAuthorityFingerprintAndOutcome()
+    {
+        var key = new DurableOperationKey("org:alpha/invoice", "request-42");
+        var fingerprint = new OperationFingerprint("sha256-canonical-json@v1", "ABC123");
+        var outcome = new DurableOperationOutcome(DurableOperationStatus.Succeeded, "invoice.created", "{\"id\":42}");
+        var timestamp = DateTimeOffset.Parse("2026-11-29T20:00:00Z", CultureInfo.InvariantCulture);
+
+        var record = new DurableOperationRecord(
+            key,
+            fingerprint,
+            DurableOperationStatus.Succeeded,
+            timestamp,
+            timestamp,
+            outcome);
+
+        Assert.Equal("org:alpha/invoice", record.Key.AuthorityScope);
+        Assert.Equal("sha256-canonical-json@v1", record.Fingerprint.Algorithm);
+        Assert.Equal("invoice.created", record.Outcome?.Code);
+    }
+
+    /// <summary>Pending is not a terminal retained outcome.</summary>
+    /// <intent>Prevent callers from treating missing evidence as a completed operation.</intent>
+    /// <scenario>Given an attempt to construct a pending outcome.</scenario>
+    /// <behavior>The contract rejects it.</behavior>
+    [Fact]
+    public void DurableOperationOutcome_RejectsPendingStatus()
+    {
+        Assert.Throws<ArgumentOutOfRangeException>(() =>
+            new DurableOperationOutcome(DurableOperationStatus.Pending, "pending"));
+    }
     /// <summary>When start Update Complete Transitions, then it behaves as expected.</summary>
     /// <intent>Document expected behavior for start Update Complete Transitions.</intent>
     /// <scenario>Given start Update Complete Transitions.</scenario>

@@ -369,11 +369,14 @@ public static class SqlPlatformServiceCollectionExtensions
                 o.SchemaName = auditOptions.SchemaName;
                 o.AuditEventsTable = auditOptions.AuditEventsTable;
                 o.AuditAnchorsTable = auditOptions.AuditAnchorsTable;
+                o.AuditEnvelopesTable = auditOptions.AuditEnvelopesTable;
+                o.AuditProjectionIntentsTable = auditOptions.AuditProjectionIntentsTable;
                 o.ValidationOptions = auditOptions.ValidationOptions;
             });
 
         services.TryAddSingleton<IAuditEventWriter, SqlAuditEventWriter>();
         services.TryAddSingleton<IAuditEventReader, SqlAuditEventReader>();
+        services.TryAddSingleton<ITransactionEnlistableAuditWriter, SqlTransactionEnlistableAuditWriter>();
     }
 
     private static void RegisterOperations(IServiceCollection services, SqlPlatformOptions options)
@@ -393,10 +396,12 @@ public static class SqlPlatformServiceCollectionExtensions
                 o.SchemaName = operationOptions.SchemaName;
                 o.OperationsTable = operationOptions.OperationsTable;
                 o.OperationEventsTable = operationOptions.OperationEventsTable;
+                o.DurableOperationRecordsTable = operationOptions.DurableOperationRecordsTable;
             });
 
         services.TryAddSingleton<IOperationTracker, SqlOperationTracker>();
         services.TryAddSingleton<IOperationWatcher, SqlOperationWatcher>();
+        services.TryAddSingleton<ITransactionEnlistableOperationStore, SqlDurableOperationStore>();
     }
 
     private static IOutbox ResolveDefaultOutbox(IServiceProvider provider)

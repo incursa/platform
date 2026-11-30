@@ -337,6 +337,49 @@ internal static class SqlServerSchemaMigrations
             cancellationToken);
     }
 
+    public static Task ApplyDurableOperationsAsync(
+        string connectionString,
+        string schemaName,
+        ILogger? logger,
+        CancellationToken cancellationToken)
+    {
+        var variables = new Dictionary<string, string>(StringComparer.Ordinal)
+        {
+            ["SchemaName"] = schemaName,
+            ["DurableOperationRecordsTable"] = "DurableOperationRecords",
+        };
+        return ApplyModuleAsync(
+            connectionString,
+            "DurableOperations",
+            schemaName,
+            BuildJournalTableName("DurableOperations", "DurableOperationRecords"),
+            variables,
+            logger,
+            cancellationToken);
+    }
+
+    public static Task ApplyAuthoritativeAuditAsync(
+        string connectionString,
+        string schemaName,
+        ILogger? logger,
+        CancellationToken cancellationToken)
+    {
+        var variables = new Dictionary<string, string>(StringComparer.Ordinal)
+        {
+            ["SchemaName"] = schemaName,
+            ["AuditEnvelopesTable"] = "AuditEnvelopes",
+            ["AuditProjectionIntentsTable"] = "AuditProjectionIntents",
+        };
+        return ApplyModuleAsync(
+            connectionString,
+            "AuthoritativeAudit",
+            schemaName,
+            BuildJournalTableName("AuthoritativeAudit", "AuditEnvelopes", "AuditProjectionIntents"),
+            variables,
+            logger,
+            cancellationToken);
+    }
+
     public static Task ApplyControlPlaneBundleAsync(
         string connectionString,
         string schemaName,

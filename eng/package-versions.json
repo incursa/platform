@@ -23,7 +23,7 @@
     {
       "packageId": "Incursa.Platform.Audit",
       "projectPath": "src/Incursa.Platform.Audit/Incursa.Platform.Audit.csproj",
-      "version": "6.0.6"
+      "version": "6.0.7"
     },
     {
       "packageId": "Incursa.Platform.Correlation",
@@ -43,12 +43,12 @@
     {
       "packageId": "Incursa.Platform.Email",
       "projectPath": "src/Incursa.Platform.Email/Incursa.Platform.Email.csproj",
-      "version": "6.0.9"
+      "version": "6.0.10"
     },
     {
       "packageId": "Incursa.Platform.Email.AspNetCore",
       "projectPath": "src/Incursa.Platform.Email.AspNetCore/Incursa.Platform.Email.AspNetCore.csproj",
-      "version": "6.0.9"
+      "version": "6.0.10"
     },
     {
       "packageId": "Incursa.Platform.ExactlyOnce",
@@ -88,22 +88,22 @@
     {
       "packageId": "Incursa.Platform.Modularity",
       "projectPath": "src/Incursa.Platform.Modularity/Incursa.Platform.Modularity.csproj",
-      "version": "6.0.9"
+      "version": "6.0.10"
     },
     {
       "packageId": "Incursa.Platform.Modularity.AspNetCore",
       "projectPath": "src/Incursa.Platform.Modularity.AspNetCore/Incursa.Platform.Modularity.AspNetCore.csproj",
-      "version": "6.0.9"
+      "version": "6.0.10"
     },
     {
       "packageId": "Incursa.Platform.Modularity.Razor",
       "projectPath": "src/Incursa.Platform.Modularity.Razor/Incursa.Platform.Modularity.Razor.csproj",
-      "version": "6.0.9"
+      "version": "6.0.10"
     },
     {
       "packageId": "Incursa.Platform.Observability",
       "projectPath": "src/Incursa.Platform.Observability/Incursa.Platform.Observability.csproj",
-      "version": "6.0.9"
+      "version": "6.0.10"
     },
     {
       "packageId": "Incursa.Platform.Observability.Analyzers",
@@ -113,7 +113,7 @@
     {
       "packageId": "Incursa.Platform.Operations",
       "projectPath": "src/Incursa.Platform.Operations/Incursa.Platform.Operations.csproj",
-      "version": "6.0.6"
+      "version": "6.0.7"
     },
     {
       "packageId": "Incursa.Platform.Storage",
@@ -128,12 +128,12 @@
     {
       "packageId": "Incursa.Platform.Webhooks",
       "projectPath": "src/Incursa.Platform.Webhooks/Incursa.Platform.Webhooks.csproj",
-      "version": "6.0.9"
+      "version": "6.0.10"
     },
     {
       "packageId": "Incursa.Platform.Webhooks.AspNetCore",
       "projectPath": "src/Incursa.Platform.Webhooks.AspNetCore/Incursa.Platform.Webhooks.AspNetCore.csproj",
-      "version": "6.0.9"
+      "version": "6.0.10"
     },
     {
       "packageId": "Incursa.Prose.Cli",

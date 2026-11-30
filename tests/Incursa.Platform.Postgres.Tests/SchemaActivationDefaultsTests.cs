@@ -1,5 +1,7 @@
 namespace Incursa.Platform.Postgres.Tests;
 
+using Microsoft.Extensions.Hosting;
+
 public sealed class SchemaActivationDefaultsTests
 {
     /// <summary>Provider runtime options do not opt into schema deployment.</summary>
@@ -18,5 +20,17 @@ public sealed class SchemaActivationDefaultsTests
         Assert.False(new PostgresSystemLeaseOptions().EnableSchemaDeployment);
         Assert.False(new PostgresOperationOptions { ConnectionString = "Host=localhost" }.EnableSchemaDeployment);
         Assert.False(new PostgresAuditOptions { ConnectionString = "Host=localhost" }.EnableSchemaDeployment);
+    }
+
+    /// <summary>Runtime schema deployment is limited to explicitly Development hosts.</summary>
+    /// <intent>Prevent production runtime identities from activating provider DDL.</intent>
+    /// <scenario>Given production, missing, and development environment names.</scenario>
+    /// <behavior>Production and missing environments fail closed; Development is allowed for local use.</behavior>
+    [Fact]
+    public void RuntimeSchemaDeployment_FailsClosedOutsideDevelopment()
+    {
+        Assert.Throws<InvalidOperationException>(() => RuntimeSchemaDeploymentGuard.EnsureAllowed(Environments.Production));
+        Assert.Throws<InvalidOperationException>(() => RuntimeSchemaDeploymentGuard.EnsureAllowed(null));
+        RuntimeSchemaDeploymentGuard.EnsureAllowed(Environments.Development);
     }
 }

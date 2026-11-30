@@ -47,12 +47,14 @@ internal static class PostgresOperationServiceCollectionExtensions
             o.SchemaName = options.SchemaName;
             o.OperationsTable = options.OperationsTable;
             o.OperationEventsTable = options.OperationEventsTable;
+            o.DurableOperationRecordsTable = options.DurableOperationRecordsTable;
             o.EnableSchemaDeployment = options.EnableSchemaDeployment;
         });
 
         services.AddTimeAbstractions();
         services.TryAddSingleton<IOperationTracker, PostgresOperationTracker>();
         services.TryAddSingleton<IOperationWatcher, PostgresOperationWatcher>();
+        services.TryAddSingleton<ITransactionEnlistableOperationStore, PostgresDurableOperationStore>();
 
         if (options.EnableSchemaDeployment)
         {

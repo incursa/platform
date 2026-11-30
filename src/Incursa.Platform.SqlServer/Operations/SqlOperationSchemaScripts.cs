@@ -27,17 +27,20 @@ internal static class SqlOperationSchemaScripts
     /// <param name="schemaName">Schema name.</param>
     /// <param name="operationsTable">Operations table name.</param>
     /// <param name="operationEventsTable">Operation events table name.</param>
+    /// <param name="durableOperationRecordsTable">Durable operation records table name.</param>
     /// <returns>Ordered list of scripts.</returns>
     public static List<string> GetScripts(
         string schemaName,
         string operationsTable,
-        string operationEventsTable)
+        string operationEventsTable,
+        string durableOperationRecordsTable = "DurableOperationRecords")
     {
         var variables = new Dictionary<string, string>(StringComparer.Ordinal)
         {
             ["SchemaName"] = schemaName,
             ["OperationsTable"] = operationsTable,
             ["OperationEventsTable"] = operationEventsTable,
+            ["DurableOperationRecordsTable"] = durableOperationRecordsTable,
         };
 
         return GetScripts(variables);
