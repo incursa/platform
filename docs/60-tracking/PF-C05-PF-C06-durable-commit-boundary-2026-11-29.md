@@ -28,6 +28,7 @@ No product adapter or release is claimed complete until it maps its own contract
 - Focused tests: Operations 7/7; Audit 6/6; PostgreSQL schema activation 2/2; SQL Server schema activation 2/2.
 - Provider test projects compile, including the staged PostgreSQL connected commit-boundary tests for replay, changed-content conflict, retained outcome, rollback, and atomic mutation/audit/projection intent.
 - Formatting/analyzer workflow passes; the provider-transfer publication guard passes for all four held package IDs.
+- A package-only `net10.0` consumer restored and built with zero warnings/errors against the held local candidate. Its lock file resolves all ten referenced Incursa libraries to `2026.11.29-pfc05.1`, and the candidate migration tool installed and returned `--help` successfully.
 - The stricter repository-wide diagnostic build still reports 27 unrelated pre-existing analyzer errors outside the staged providers after the seven provider findings were removed.
 - A broad provider-test attempt confirmed the current environment has no Docker endpoint: PostgreSQL produced 13 static passes and 12 fixture failures; SQL Server produced 110 static passes, one skip, and 18 fixture failures. These are infrastructure failures, not connected conformance evidence.
 
@@ -39,7 +40,11 @@ No product adapter or release is claimed complete until it maps its own contract
 
 ## Immutable candidate preparation
 
-The unused qualification epoch `2026.11.29-pfc05.1` was checked against the public NuGet flat-container index on 2026-11-29 for `Incursa.Platform.InMemory`, `Incursa.Platform.Postgres`, and `Incursa.Platform.SqlServer`; it does not exist and is greater than historical `2026.3.9.853`. Candidate construction must use the reviewed source commit and record package hashes, dependency closure, SBOM/provenance, schema manifest, and rollback coordinates. The catalog remains `transfer-staged`, `packable: false`, and `publishable: false`; construction does not authorize publication or authority transfer.
+The unused qualification epoch `2026.11.29-pfc05.1` was checked against the public NuGet flat-container index on 2026-11-29 for `Incursa.Platform.InMemory`, `Incursa.Platform.Postgres`, and `Incursa.Platform.SqlServer`; it does not exist and is greater than historical `2026.3.9.853`.
+
+An immutable, non-published 11-package closure was constructed from source commit `4c2e0e08cb01c3f29d11692ab67c0289071a5273`. `artifacts/provider-candidates/2026.11.29-pfc05.1/manifest.json` records every package SHA-256, exact dependency coordinates, repository commit, SDK, and both holds. `artifacts/provider-candidates/2026.11.29-pfc05.1/sbom.spdx.json` records the candidate package-level SPDX evidence. The local consumer proof covers the three provider packages and migration CLI from this closure.
+
+These ignored qualification artifacts are retained in the qualification worktree, not a package feed. Connected schema/restore/rollback evidence is still absent, so this is a prepared candidate rather than a releasable provider epoch. The catalog remains `transfer-staged`, `packable: false`, and `publishable: false`; construction does not authorize publication or authority transfer.
 
 ## Remaining owner and infrastructure gates
 
