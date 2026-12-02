@@ -26,6 +26,11 @@
       "version": "6.0.7"
     },
     {
+      "packageId": "Incursa.Platform.Caching",
+      "projectPath": "src/Incursa.Platform.Caching/Incursa.Platform.Caching.csproj",
+      "version": "6.0.1"
+    },
+    {
       "packageId": "Incursa.Platform.Correlation",
       "projectPath": "src/Incursa.Platform.Correlation/Incursa.Platform.Correlation.csproj",
       "version": "6.0.7"

@@ -19,6 +19,50 @@ namespace Incursa.Platform.Audit.Tests;
 
 public sealed class AuditModelTests
 {
+    /// <summary>The accepted audit envelope is parsed and indexed for local authority.</summary>
+    /// <intent>Keep Platform aligned to the accepted incursa.audit.v1 boundary.</intent>
+    /// <scenario>Given a complete, locally authoritative v1 envelope.</scenario>
+    /// <behavior>The parser retains canonical event, organization, timestamp, and JSON values.</behavior>
+    [Fact]
+    public void AuditEnvelopeV1_Parse_AcceptsAuthoritativeEnvelope()
+    {
+        const string json = """
+            {
+              "schemaVersion":"incursa.audit.v1",
+              "eventId":"evt-42",
+              "occurredAtUtc":"2026-11-29T20:00:00Z",
+              "summary":"Invoice created",
+              "actor":{"type":"user","id":"user-1"},
+              "organization":{"id":"org-1"},
+              "product":{"id":"billing","environment":"test"},
+              "action":{"name":"invoice.create","version":1},
+              "targets":[{"type":"invoice","id":"invoice-42","role":"primary"}],
+              "outcome":{"status":"success"},
+              "correlation":{"correlationId":"request-42"},
+              "provenance":{"producer":"billing","authorityKind":"local-audit-store","authorityStore":"billing-db","recordedAtUtc":"2026-11-29T20:00:00Z"},
+              "sensitivity":{"classification":"internal","containsPersonalData":false,"redactionPolicy":"billing.audit@v1"},
+              "visibility":{"audience":"organization","exportable":true},
+              "governance":{"retentionPolicy":"billing.retention@v1","deletionPolicy":"billing.deletion@v1","exportPolicy":"billing.export@v1","incidentAccessPolicy":"billing.incident@v1"},
+              "attributes":{"source":"api"}
+            }
+            """;
+
+        var envelope = AuditEnvelopeV1.Parse(json);
+
+        Assert.Equal("evt-42", envelope.EventId);
+        Assert.Equal("org-1", envelope.OrganizationId);
+        Assert.Contains("local-audit-store", envelope.EnvelopeJson, StringComparison.Ordinal);
+    }
+
+    /// <summary>External projection authority is rejected.</summary>
+    /// <intent>Keep WorkOS and other sinks secondary to the product-local audit store.</intent>
+    /// <scenario>Given an otherwise incomplete envelope that names a non-local authority.</scenario>
+    /// <behavior>The parser rejects it before persistence.</behavior>
+    [Fact]
+    public void AuditEnvelopeV1_Parse_RejectsWrongSchemaVersion()
+    {
+        Assert.Throws<ArgumentException>(() => AuditEnvelopeV1.Parse("{\"schemaVersion\":\"workos.audit.v1\"}"));
+    }
     /// <summary>When anchor Trims Values, then it behaves as expected.</summary>
     /// <intent>Document expected behavior for anchor Trims Values.</intent>
     /// <scenario>Given anchor Trims Values.</scenario>
