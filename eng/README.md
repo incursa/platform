@@ -28,6 +28,8 @@ This directory holds monorepo governance and release helpers for `Incursa.Platfo
   Packs only the allowlisted projects from the catalog, optionally limited to affected projects.
 - `Test-PackageVersionChanges.ps1`
   Fails when packable project changes are present without corresponding package version bumps.
+- `Test-PackageCatalogClassification.ps1`
+  Enforces non-packable catalog classifications for repository qualification projects.
 
 ## Usage
 
@@ -38,6 +40,7 @@ pwsh -File eng/Resolve-VersionPlan.ps1 -Base origin/main -Head HEAD -AsJson
 pwsh -File eng/Apply-VersionPlan.ps1 -Base origin/main -Head HEAD
 pwsh -File eng/Invoke-PreCommitVersionPlan.ps1
 pwsh -File eng/Commit-VersionedChanges.ps1 -Message "Add Stripe billing integration"
+pwsh -File eng/Test-PackageCatalogClassification.ps1
 pwsh -File eng/Test-PackageVersionChanges.ps1 -Base origin/main -Head HEAD
 pwsh -File eng/Set-PackageVersionBaseline.ps1 -Version 6.0.0
 pwsh -File eng/Pack-PublicPackages.ps1 -Configuration Release -OutputPath ./nupkgs

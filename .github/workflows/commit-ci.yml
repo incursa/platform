@@ -113,9 +113,17 @@ jobs:
         shell: pwsh
         run: pwsh -File scripts/quality/run-blocking-tests.ps1 -NoRestore -NoBuild
 
+      - name: Validate committed package catalog classifications
+        shell: pwsh
+        run: pwsh -File eng/Test-PackageCatalogClassification.ps1
+
       - name: Regenerate package catalog
         shell: pwsh
         run: pwsh -File eng/Generate-PackageCatalog.ps1
+
+      - name: Validate regenerated package catalog classifications
+        shell: pwsh
+        run: pwsh -File eng/Test-PackageCatalogClassification.ps1
 
       - name: Pack affected public packages
         shell: pwsh
