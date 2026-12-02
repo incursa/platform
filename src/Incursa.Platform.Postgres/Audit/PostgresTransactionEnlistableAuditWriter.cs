@@ -37,6 +37,9 @@ public sealed class PostgresTransactionEnlistableAuditWriter : ITransactionEnlis
     }
 
     /// <inheritdoc />
+    /// <exception cref="ArgumentNullException">
+    /// <paramref name="transaction"/> is <see langword="null"/>.
+    /// </exception>
     public async Task WriteAsync(
         DbConnection connection,
         DbTransaction transaction,
@@ -44,6 +47,7 @@ public sealed class PostgresTransactionEnlistableAuditWriter : ITransactionEnlis
         AuditProjectionIntent? projectionIntent = null,
         CancellationToken cancellationToken = default)
     {
+        ArgumentNullException.ThrowIfNull(transaction);
         var postgresConnection = connection as NpgsqlConnection
             ?? throw new ArgumentException("An NpgsqlConnection is required.", nameof(connection));
         if (transaction is not NpgsqlTransaction postgresTransaction || !ReferenceEquals(transaction.Connection, connection))

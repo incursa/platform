@@ -37,6 +37,9 @@ public sealed class SqlTransactionEnlistableAuditWriter : ITransactionEnlistable
     }
 
     /// <inheritdoc />
+    /// <exception cref="ArgumentNullException">
+    /// <paramref name="transaction"/> is <see langword="null"/>.
+    /// </exception>
     public async Task WriteAsync(
         DbConnection connection,
         DbTransaction transaction,
@@ -44,6 +47,7 @@ public sealed class SqlTransactionEnlistableAuditWriter : ITransactionEnlistable
         AuditProjectionIntent? projectionIntent = null,
         CancellationToken cancellationToken = default)
     {
+        ArgumentNullException.ThrowIfNull(transaction);
         var sqlConnection = connection as SqlConnection
             ?? throw new ArgumentException("A SqlConnection is required.", nameof(connection));
         if (transaction is not SqlTransaction sqlTransaction || !ReferenceEquals(transaction.Connection, connection))
