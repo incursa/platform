@@ -20,16 +20,17 @@ Exact infrastructure and evidence receipts are in
 [`PF-C20-postgres-test-evidence-2026-11-30.md`](PF-C20-postgres-test-evidence-2026-11-30.md).
 SQL Server connected qualification, provider publication/authority transfer,
 consumer cutover, PF-G3, production deployment, and ERP adoption remain
-separate gates. Statements below that say no PostgreSQL endpoint was available
-describe only the original 2026-11-29 execution.
+separate gates. The sections under **Original 2026-11-29 snapshot** preserve
+the earlier state and do not override this later bounded PostgreSQL result.
 
 ## Disposition
 
 The independently eligible source-transfer and disconnected qualification work
-is complete. No PostgreSQL or SQL Server connected conformance claim is made.
-PF-C05 remains blocked, PF-C06 remains blocked on PF-C05, and this record does
-not pass PF-G3 or authorize publication, provider-authority transfer, consumer
-cutover, live migration, deployment, retention-policy change, or ERP work.
+is complete. The later bounded PF-C20 PostgreSQL qualification linked above is
+also complete; no SQL Server connected conformance claim is made. PF-C05
+remains blocked, PF-C06 remains blocked on PF-C05, and this record does not pass
+PF-G3 or authorize publication, provider-authority transfer, consumer cutover,
+live migration, deployment, retention-policy change, or ERP work.
 
 The accepted portfolio boundary is unchanged: each application owns its
 database, schema, migration, authorization, and authoritative data;
@@ -37,7 +38,15 @@ PostgreSQL is the default for new applications; SQL Server remains supported;
 runtime identities do not receive DDL authority; and WorkOS is a secondary
 projection of product-local authoritative audit evidence.
 
-## Exact source and authority state
+## Original 2026-11-29 snapshot
+
+The sections below preserve the state observed before PF-C20 supplied the
+bounded connected PostgreSQL evidence. They remain useful for source lineage,
+disconnected results, and the decisions that were open at that time. Statements
+about unavailable endpoints or unexecuted PostgreSQL tests are historical; the
+linked PF-C20 record governs the later PostgreSQL qualification claim.
+
+### Exact source and authority state
 
 | Item | Exact evidence | Disposition |
 | --- | --- | --- |
@@ -52,7 +61,7 @@ projection of product-local authoritative audit evidence.
 PF-M3.1 cutover sequence is complete. Platform must use a never-published epoch
 greater than historical `2026.3.9.853`; no epoch is selected here.
 
-## Qualification executed on 2026-11-29
+### Qualification executed on 2026-11-29
 
 The host had .NET SDK `10.0.302` but not pinned SDK `10.0.103`. The same
 documented compatibility SDK used by the transfer stage was therefore used for
@@ -79,7 +88,7 @@ The test-triage shell wrapper could not run because this Windows host has no
 WSL distribution. Equivalent provider commands produced the retained TRX
 files directly.
 
-## Current provider capability disposition
+### Provider capability disposition at that snapshot
 
 | Capability | Current source state | Qualification disposition |
 | --- | --- | --- |
@@ -98,7 +107,7 @@ files directly.
 InMemory remains a deterministic single-process semantic provider only. Its
 passing tests are not evidence for cross-process transactions or coordination.
 
-## Connected PostgreSQL and SQL Server conformance
+### Connected endpoint state at that snapshot
 
 This machine exposed no Docker or Podman command, no PostgreSQL or SQL Server
 service, no provider connection configuration, and no authorized disposable
@@ -114,7 +123,7 @@ existence is reusable implementation evidence, but running none of them is not
 equivalent to connected conformance, and several required PF-M3.1 failure
 scenarios do not yet have an explicit two-host test.
 
-## Consumer integration readiness
+### Consumer integration readiness
 
 PF-C18 records the released coordinates as `Incursa.Numbering 0.1.0-alpha.1`,
 `Incursa.EffectiveDatedData 0.1.0-rc.1`, and
@@ -136,7 +145,7 @@ their authority and connected qualification complete. Consumer schemas,
 business transitions, authorization, retention, and recovery policies remain
 product-owned.
 
-## PF-C06 authoritative local audit
+### PF-C06 authoritative local audit
 
 The accepted `incursa.audit.v1` envelope requires actor, canonical
 organization, product/environment, versioned action, targets, outcome,
@@ -158,7 +167,7 @@ either a transaction-enlistable application-owned audit adapter or an accepted
 durable journal/cursor contract after PF-C05 supplies the qualified provider
 boundary. WorkOS remains non-authoritative.
 
-## Exact blockers and owner decisions
+### Blockers and owner decisions at that snapshot
 
 1. Provide authorized disposable PostgreSQL and SQL Server targets, or an
    approved CI environment, capable of two independent application hosts and
