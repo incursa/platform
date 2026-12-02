@@ -39,6 +39,9 @@ public sealed class PostgresDurableOperationStore : ITransactionEnlistableOperat
     }
 
     /// <inheritdoc />
+    /// <exception cref="ArgumentNullException">
+    /// <paramref name="transaction"/> is <see langword="null"/>.
+    /// </exception>
     public async Task<DurableOperationAdmission> AdmitAsync(
         DbConnection connection,
         DbTransaction transaction,
@@ -47,6 +50,7 @@ public sealed class PostgresDurableOperationStore : ITransactionEnlistableOperat
         DateTimeOffset admittedAtUtc,
         CancellationToken cancellationToken = default)
     {
+        ArgumentNullException.ThrowIfNull(transaction);
         var postgresConnection = RequireConnection(connection);
         var postgresTransaction = RequireTransaction(transaction, postgresConnection);
         ArgumentNullException.ThrowIfNull(key);
@@ -93,6 +97,9 @@ public sealed class PostgresDurableOperationStore : ITransactionEnlistableOperat
     }
 
     /// <inheritdoc />
+    /// <exception cref="ArgumentNullException">
+    /// <paramref name="transaction"/> is <see langword="null"/>.
+    /// </exception>
     public async Task<DurableOperationRecord> RecordOutcomeAsync(
         DbConnection connection,
         DbTransaction transaction,
@@ -102,6 +109,7 @@ public sealed class PostgresDurableOperationStore : ITransactionEnlistableOperat
         DateTimeOffset recordedAtUtc,
         CancellationToken cancellationToken = default)
     {
+        ArgumentNullException.ThrowIfNull(transaction);
         var postgresConnection = RequireConnection(connection);
         var postgresTransaction = RequireTransaction(transaction, postgresConnection);
         ArgumentNullException.ThrowIfNull(key);
@@ -165,12 +173,16 @@ public sealed class PostgresDurableOperationStore : ITransactionEnlistableOperat
     }
 
     /// <inheritdoc />
+    /// <exception cref="ArgumentNullException">
+    /// <paramref name="transaction"/> is <see langword="null"/>.
+    /// </exception>
     public async Task<DurableOperationRecord?> ReadAsync(
         DbConnection connection,
         DbTransaction transaction,
         DurableOperationKey key,
         CancellationToken cancellationToken = default)
     {
+        ArgumentNullException.ThrowIfNull(transaction);
         var postgresConnection = RequireConnection(connection);
         var postgresTransaction = RequireTransaction(transaction, postgresConnection);
         ArgumentNullException.ThrowIfNull(key);

@@ -37,6 +37,9 @@ public sealed class SqlDurableOperationStore : ITransactionEnlistableOperationSt
     }
 
     /// <inheritdoc />
+    /// <exception cref="ArgumentNullException">
+    /// <paramref name="transaction"/> is <see langword="null"/>.
+    /// </exception>
     public async Task<DurableOperationAdmission> AdmitAsync(
         DbConnection connection,
         DbTransaction transaction,
@@ -45,6 +48,7 @@ public sealed class SqlDurableOperationStore : ITransactionEnlistableOperationSt
         DateTimeOffset admittedAtUtc,
         CancellationToken cancellationToken = default)
     {
+        ArgumentNullException.ThrowIfNull(transaction);
         var sqlConnection = RequireConnection(connection);
         var sqlTransaction = RequireTransaction(transaction, sqlConnection);
         ArgumentNullException.ThrowIfNull(key);
@@ -92,6 +96,9 @@ public sealed class SqlDurableOperationStore : ITransactionEnlistableOperationSt
     }
 
     /// <inheritdoc />
+    /// <exception cref="ArgumentNullException">
+    /// <paramref name="transaction"/> is <see langword="null"/>.
+    /// </exception>
     public async Task<DurableOperationRecord> RecordOutcomeAsync(
         DbConnection connection,
         DbTransaction transaction,
@@ -101,6 +108,7 @@ public sealed class SqlDurableOperationStore : ITransactionEnlistableOperationSt
         DateTimeOffset recordedAtUtc,
         CancellationToken cancellationToken = default)
     {
+        ArgumentNullException.ThrowIfNull(transaction);
         var sqlConnection = RequireConnection(connection);
         var sqlTransaction = RequireTransaction(transaction, sqlConnection);
         ArgumentNullException.ThrowIfNull(key);
@@ -158,12 +166,16 @@ public sealed class SqlDurableOperationStore : ITransactionEnlistableOperationSt
     }
 
     /// <inheritdoc />
+    /// <exception cref="ArgumentNullException">
+    /// <paramref name="transaction"/> is <see langword="null"/>.
+    /// </exception>
     public async Task<DurableOperationRecord?> ReadAsync(
         DbConnection connection,
         DbTransaction transaction,
         DurableOperationKey key,
         CancellationToken cancellationToken = default)
     {
+        ArgumentNullException.ThrowIfNull(transaction);
         var sqlConnection = RequireConnection(connection);
         var sqlTransaction = RequireTransaction(transaction, sqlConnection);
         ArgumentNullException.ThrowIfNull(key);
