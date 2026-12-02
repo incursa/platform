@@ -165,6 +165,17 @@ function Get-CatalogMetadata {
         [string]$ProjectName
     )
 
+    if ($ProjectPath -eq "scripts/testing/postgres-test/qualification/PostgresTestQualification.csproj") {
+        return [ordered]@{
+            zone = "scripts"
+            category = "qualification"
+            classification = "test-only"
+            packable = $false
+            publishable = $false
+            notes = "Connected PostgreSQL qualification executable retained for evidence collection and excluded from packing and publication."
+        }
+    }
+
     if ($ProjectPath -like "tests/*") {
         if ($ProjectPath -eq "tests/Incursa.Platform.TestUtilities/Incursa.Platform.TestUtilities.csproj") {
             return [ordered]@{

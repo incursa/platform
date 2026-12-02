@@ -125,6 +125,10 @@ jobs:
         shell: pwsh
         run: pwsh -File eng/Generate-PackageCatalog.ps1
 
+      - name: Validate package catalog classifications
+        shell: pwsh
+        run: pwsh -File eng/Test-PackageCatalogClassification.ps1
+
       - name: Enforce SQL provider transfer publication hold
         shell: pwsh
         run: pwsh -File eng/Test-ProviderTransferPublicationHold.ps1
