@@ -1,7 +1,21 @@
 {
-  "generatedAt": "2026-03-12T00:13:58.8258168-06:00",
+  "generatedAt": "2026-12-02T08:07:56.4316628-07:00",
   "generatedBy": "eng/Generate-PackageCatalog.ps1",
   "projects": [
+    {
+      "projectPath": "scripts/testing/postgres-test/qualification/PostgresTestQualification.csproj",
+      "packageId": "PostgresTestQualification",
+      "zone": "scripts",
+      "category": "qualification",
+      "classification": "test-only",
+      "packable": false,
+      "publishable": false,
+      "origin": {
+        "kind": "existing-repo",
+        "sourcePath": "C:/src/incursa/platform"
+      },
+      "notes": "Connected PostgreSQL qualification executable retained for evidence collection and excluded from packing and publication."
+    },
     {
       "projectPath": "src/Incursa.Platform.Access.AspNetCore/Incursa.Platform.Access.AspNetCore.csproj",
       "packageId": "Incursa.Platform.Access.AspNetCore",
@@ -47,6 +61,20 @@
     {
       "projectPath": "src/Incursa.Platform.Audit/Incursa.Platform.Audit.csproj",
       "packageId": "Incursa.Platform.Audit",
+      "zone": "src",
+      "category": "capabilities",
+      "classification": "public-packable",
+      "packable": true,
+      "publishable": true,
+      "origin": {
+        "kind": "existing-repo",
+        "sourcePath": "C:/src/incursa/platform"
+      },
+      "notes": "Public capability package."
+    },
+    {
+      "projectPath": "src/Incursa.Platform.Caching/Incursa.Platform.Caching.csproj",
+      "packageId": "Incursa.Platform.Caching",
       "zone": "src",
       "category": "capabilities",
       "classification": "public-packable",
@@ -199,6 +227,20 @@
       "notes": "Public capability package."
     },
     {
+      "projectPath": "src/Incursa.Platform.InMemory/Incursa.Platform.InMemory.csproj",
+      "packageId": "Incursa.Platform.InMemory",
+      "zone": "src",
+      "category": "providers",
+      "classification": "transfer-staged",
+      "packable": false,
+      "publishable": false,
+      "origin": {
+        "kind": "imported-repo",
+        "sourcePath": "C:/src/incursa/integrations-public"
+      },
+      "notes": "Provider source transferred from integrations-public; packing and publication remain blocked pending epoch selection, PF-M3.1 qualification, and owner approval."
+    },
+    {
       "projectPath": "src/Incursa.Platform.Metrics.AspNetCore/Incursa.Platform.Metrics.AspNetCore.csproj",
       "packageId": "Incursa.Platform.Metrics.AspNetCore",
       "zone": "src",
@@ -297,6 +339,34 @@
       "notes": "Public capability package."
     },
     {
+      "projectPath": "src/Incursa.Platform.Postgres/Incursa.Platform.Postgres.csproj",
+      "packageId": "Incursa.Platform.Postgres",
+      "zone": "src",
+      "category": "providers",
+      "classification": "transfer-staged",
+      "packable": false,
+      "publishable": false,
+      "origin": {
+        "kind": "imported-repo",
+        "sourcePath": "C:/src/incursa/integrations-public"
+      },
+      "notes": "Provider source transferred from integrations-public; packing and publication remain blocked pending epoch selection, PF-M3.1 qualification, and owner approval."
+    },
+    {
+      "projectPath": "src/Incursa.Platform.SqlServer/Incursa.Platform.SqlServer.csproj",
+      "packageId": "Incursa.Platform.SqlServer",
+      "zone": "src",
+      "category": "providers",
+      "classification": "transfer-staged",
+      "packable": false,
+      "publishable": false,
+      "origin": {
+        "kind": "imported-repo",
+        "sourcePath": "C:/src/incursa/integrations-public"
+      },
+      "notes": "Provider source transferred from integrations-public; packing and publication remain blocked pending epoch selection, PF-M3.1 qualification, and owner approval."
+    },
+    {
       "projectPath": "src/Incursa.Platform.Storage/Incursa.Platform.Storage.csproj",
       "packageId": "Incursa.Platform.Storage",
       "zone": "src",
@@ -381,6 +451,20 @@
       "notes": "Automated test project."
     },
     {
+      "projectPath": "tests/Incursa.Platform.Caching.Tests/Incursa.Platform.Caching.Tests.csproj",
+      "packageId": "Incursa.Platform.Caching.Tests",
+      "zone": "tests",
+      "category": "tests",
+      "classification": "test-only",
+      "packable": false,
+      "publishable": false,
+      "origin": {
+        "kind": "existing-repo",
+        "sourcePath": "C:/src/incursa/platform"
+      },
+      "notes": "Automated test project."
+    },
+    {
       "projectPath": "tests/Incursa.Platform.Correlation.Tests/Incursa.Platform.Correlation.Tests.csproj",
       "packageId": "Incursa.Platform.Correlation.Tests",
       "zone": "tests",
@@ -409,6 +493,20 @@
       "notes": "Automated test project."
     },
     {
+      "projectPath": "tests/Incursa.Platform.InMemory.Tests/Incursa.Platform.InMemory.Tests.csproj",
+      "packageId": "Incursa.Platform.InMemory.Tests",
+      "zone": "tests",
+      "category": "tests",
+      "classification": "test-only",
+      "packable": false,
+      "publishable": false,
+      "origin": {
+        "kind": "imported-repo",
+        "sourcePath": "C:/src/incursa/integrations-public"
+      },
+      "notes": "Automated test project."
+    },
+    {
       "projectPath": "tests/Incursa.Platform.Observability.Tests/Incursa.Platform.Observability.Tests.csproj",
       "packageId": "Incursa.Platform.Observability.Tests",
       "zone": "tests",
@@ -433,6 +531,34 @@
       "origin": {
         "kind": "existing-repo",
         "sourcePath": "C:/src/incursa/platform"
+      },
+      "notes": "Automated test project."
+    },
+    {
+      "projectPath": "tests/Incursa.Platform.Postgres.Tests/Incursa.Platform.Postgres.Tests.csproj",
+      "packageId": "Incursa.Platform.Postgres.Tests",
+      "zone": "tests",
+      "category": "tests",
+      "classification": "test-only",
+      "packable": false,
+      "publishable": false,
+      "origin": {
+        "kind": "imported-repo",
+        "sourcePath": "C:/src/incursa/integrations-public"
+      },
+      "notes": "Automated test project."
+    },
+    {
+      "projectPath": "tests/Incursa.Platform.SqlServer.Tests/Incursa.Platform.SqlServer.Tests.csproj",
+      "packageId": "Incursa.Platform.SqlServer.Tests",
+      "zone": "tests",
+      "category": "tests",
+      "classification": "test-only",
+      "packable": false,
+      "publishable": false,
+      "origin": {
+        "kind": "imported-repo",
+        "sourcePath": "C:/src/incursa/integrations-public"
       },
       "notes": "Automated test project."
     },
@@ -519,6 +645,20 @@
         "sourcePath": "C:/src/incursa/platform"
       },
       "notes": "Automated test project."
+    },
+    {
+      "projectPath": "tools/migrations/src/Incursa.Platform.SchemaMigrations.Cli/Incursa.Platform.SchemaMigrations.Cli.csproj",
+      "packageId": "Incursa.Platform.SchemaMigrations.Cli",
+      "zone": "tools",
+      "category": "tools",
+      "classification": "transfer-staged",
+      "packable": false,
+      "publishable": false,
+      "origin": {
+        "kind": "imported-repo",
+        "sourcePath": "C:/src/incursa/integrations-public"
+      },
+      "notes": "Schema migrator source transferred from integrations-public; packing and publication remain blocked pending epoch selection, PF-M3.1 qualification, and owner approval."
     },
     {
       "projectPath": "tools/observability/src/Incursa.Platform.Observability.Analyzers/Incursa.Platform.Observability.Analyzers.csproj",

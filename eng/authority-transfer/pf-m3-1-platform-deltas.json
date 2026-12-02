@@ -1,0 +1,849 @@
+{
+  "sourceManifest": "eng/authority-transfer/pf-m3-1-source-manifest.json",
+  "generatedAtUtc": "2026-11-28T23:41:07.5930959Z",
+  "changedCount": 165,
+  "addedCount": 3,
+  "removedCount": 0,
+  "changed": [
+    {
+      "path": "src/Incursa.Platform.InMemory/Incursa.Platform.InMemory.csproj",
+      "sourceSha256": "6f5be443a8ff2324a36588a2088b84c21ebd0ff2e8281bb9b94d1fa35a9bc47d",
+      "platformSha256": "966ee487805030c83a1a4a2088b54506a004d5641f846f1a039f341c399b28a5"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Audit/PostgresAuditOptions.cs",
+      "sourceSha256": "5ef7fd69eaf1cc4f34c82a577002a9e88fcdbf5b27293fbefb98c44c4853cb71",
+      "platformSha256": "2e0a825561fa1545676117051c9fced8ffddbedb6d503cb4fa76ced82fe2064b"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/ConnectionStringComparer.cs",
+      "sourceSha256": "5c8c66fe758a59f7c61045a5e31273b4783ee6eb0a0d6c6036143cd09ef0a801",
+      "platformSha256": "378b2cfcfaa05f93613647add6e984c955304b17f92f44c591a26a3318900e99"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/DapperTypeHandlers.cs",
+      "sourceSha256": "a878c2c108ff5f7bb11980b44044dff7fb19dce03ab169975ebf3513387d3dd7",
+      "platformSha256": "00438ed2cdc28b697ee0c01ecb3e5d5bef701c225554e081c6795c0ab809cdf7"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/DatabaseSchemaBackgroundService.cs",
+      "sourceSha256": "6049b1fc4a011f85597314143b8fa2a36b8ce159d14c3546408ee2777340fa66",
+      "platformSha256": "7e753a178262b2de384683e55c5b38c1aad6c0c1d233a63e78388f5a4c1136fa"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/DatabaseSchemaCompletion.cs",
+      "sourceSha256": "812c0d49c3f6a77777e1131731fd7d501440641ec3e9156eaeacd67b8d6b4d78",
+      "platformSha256": "7326ecd17f25640a0197fc9aa788c2fed07e86a6b75cb2a53f07fba550b47d47"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/DatabaseSchemaManager.cs",
+      "sourceSha256": "9a6663777c9697001e457398d1bba8af426e0d02813bff804df87530d80dd302",
+      "platformSha256": "c3cff95048e61ffa83b90a49f81e8ee6b39cbd279bc630ee73dc265745210727"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Fanout/ConfiguredFanoutRepositoryProvider.cs",
+      "sourceSha256": "6f4c6e445c258e7de3c3f9dc1e5583b23cbf737ff31a8bd49a86f154eb343608",
+      "platformSha256": "b3251c960943fcffbd66ec619d39b1a781aeaca6e21dfee2301b7c6ca5040ddd"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Fanout/DynamicFanoutRepositoryProvider.cs",
+      "sourceSha256": "041057af455fcb560350af5c2e734dbdbdfbd7e688e104fe567e4558b4575aa5",
+      "platformSha256": "e2a5fc62bec05a86da2465a931ff8b030dc59bd446d23ce9900d566e0141c01e"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Fanout/PlatformFanoutRepositoryProvider.cs",
+      "sourceSha256": "24f104e950d775562ddbbbbfdf3ac7f32a4ddb1986fe96179c6169d71ceeb6b2",
+      "platformSha256": "e8a5fdbcff6ba27718ad9ce7f8f24c6f3782d6db0769fdf70dc98ddf1361168f"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Fanout/PostgresFanoutCursorRepository.cs",
+      "sourceSha256": "f56b4f3bb4d7762f17d9c113896164c63b912893d6a5594cb68e4815ff708268",
+      "platformSha256": "78f15a9ea6ca93dca6e3ff2859a734bdd4c3e0515a0ea12faabb3fec2c869a68"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Fanout/PostgresFanoutOptions.cs",
+      "sourceSha256": "1eaac211c1de0f9dc7de864898d48bc0706c1c31cd9187bcde2f056a46135f80",
+      "platformSha256": "0a67ae63d7616b72241936a03a41d9bfdd12aa8f3ecfb75b3ac3660bb1cee80b"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Fanout/PostgresFanoutOptionsValidator.cs",
+      "sourceSha256": "c89f87e62714771bd0702f6fa99efcc7b9bf986a57e06152128ec34edbf2ad3a",
+      "platformSha256": "4c87e6b73ebcecc8cdc0055bd714c17965d59c3e9cf3b6f0f8dc2047d528b7d9"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Fanout/PostgresFanoutPolicyRepository.cs",
+      "sourceSha256": "e0d06f0584185c08991f1c7b450494dc2cbbf4ed8c8075a02af833ee78c0fdf6",
+      "platformSha256": "8064f8451c7a6c696a4db37198e68654e4579bf339cc017a6a79b18f02caffcb"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Fanout/PostgresFanoutServiceCollectionExtensions.cs",
+      "sourceSha256": "15ec7d59c05c2677c250a05973727865ad7e46428afd7d53c20e09701af6a4fc",
+      "platformSha256": "48c0bfdb86cd5cd16d5fe6d1350130fd4d4e217e82df1f5678ded19e13e78723"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Idempotency/PlatformIdempotencyStoreProvider.cs",
+      "sourceSha256": "ee2c6e385c30a9829913d5c1122fbf9cf1536162f5996487092130fb6026a156",
+      "platformSha256": "a36a9f006c1605f3af480c1b5943df81c1d54b9a5c7e1a6798b2ba339906838c"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Inbox/ConfiguredInboxWorkStoreProvider.cs",
+      "sourceSha256": "e8519208b5d19c9910ef343faeead5429bc1f19a1be58248a0bd504f80032c40",
+      "platformSha256": "e279ac0ceb4737a62bc5be2cb2d542dfa36748e9d429aa6fb1ada3a857a08ef2"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Inbox/DynamicInboxWorkStoreProvider.cs",
+      "sourceSha256": "8863f22b6ce16a0c895c2221bc09e04ef9fc88525d4470963343cfe77a078798",
+      "platformSha256": "674c7bccb93d304214ff2e38f5fcceb8737e23599a87b6fc4eeb9fa6106df0a1"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Inbox/InboxCleanupService.cs",
+      "sourceSha256": "ce0e232e5da340d775fab6516a01cce02aee1816b3141e39a08cf8d433468128",
+      "platformSha256": "e1646cec501adf6099c76b51a0c24e856eb7d00f9509d1ac346c97a865766c38"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Inbox/MultiInboxCleanupService.cs",
+      "sourceSha256": "07c54d32047ff2c7849632f49d06c9f3caba3d24403e118ae844162506200b99",
+      "platformSha256": "b6d3a5e82bc871bc2df161975de92707cd74c9796353171b5999c5b800057b8a"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Inbox/PlatformInboxWorkStoreProvider.cs",
+      "sourceSha256": "fcc23ca6d1e72a0b11b7e41814083035560a1089388343f0332f1ec0462b4939",
+      "platformSha256": "23b84f0d8357962f954bbd48e9f3367ec900e35e24b62cf4f160fb9cecdf5a74"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Inbox/PostgresInboxOptions.cs",
+      "sourceSha256": "731afbe6591874e0272d13e33a21d27c044640ba97aeb6b3bfb477f45383c7d5",
+      "platformSha256": "30711deeec02ee0f7c83b3de8591369b2b6080a1ecebbbd9d594a35cc8120a71"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Inbox/PostgresInboxOptionsValidator.cs",
+      "sourceSha256": "20246c5fa40287c2ae82c4ae513459c45ece4e6aba81b0fc60ac38833c3745e9",
+      "platformSha256": "5c70582f4645ba9b07bfc3e2a2d672aa2c7ca9ca38ea6ed4f2f34566ab8ccf21"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Incursa.Platform.Postgres.csproj",
+      "sourceSha256": "289123e8774e83d3586d7ab33aa1cff6f6971b81d3a9500ee475e404c436367a",
+      "platformSha256": "8917765280fbb73c1087ff0d299dd5a74a284246ba4fcefc3f341c20034fccd7"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Lease/ConfiguredLeaseFactoryProvider.cs",
+      "sourceSha256": "c5cdda0ce9ec2b89d8ef5661b59c41f31ca6066a66c4ab63200656091b224ec8",
+      "platformSha256": "54398f7592349037dbf3aebd438cc3c9f32f5e707592e0ce67c575cd60ee575a"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Lease/DynamicLeaseFactoryProvider.cs",
+      "sourceSha256": "6de9b1f00ff5155e11bb96fcc31957ed2d38173cb105bcb198152ca6fdbb7a2e",
+      "platformSha256": "7b304cc8e77307d16828881989a60b799d2162859855a2865dcdc51752c6e347"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Lease/PlatformLeaseFactoryProvider.cs",
+      "sourceSha256": "91fb1e4c741e50952748d1d6cdf04082a435330856d43edd4063221811332aed",
+      "platformSha256": "73cf7fcf0ff4339499fb331a96bd9c7a2cd1cdf4426a29cd3fdfbf520d193400"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Lease/PostgresLeaseFactory.cs",
+      "sourceSha256": "48eb251c727bc0b584d61cb54a43cf8b1700d19cbea9bcff5e9e03600af95049",
+      "platformSha256": "8880950645285117788abdfb1bb0bf5fa0f0d1c0773968b9a54a2c78a61c2655"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Lease/PostgresLeaseRunner.cs",
+      "sourceSha256": "edb2ec812a3b89bc2a97ecce499a74711a1754c041e5fdf18b95e762cc2b30a0",
+      "platformSha256": "3d196666a1864904a8770c479ec9bd28c1b4fd4ae1983f2c65289fb5e32cc068"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Lease/PostgresLeaseServiceCollectionExtensions.cs",
+      "sourceSha256": "3c9b9c84999dd084e453eca6360d95ec4eb6c011ed6bc0344482e00fd83ac8e4",
+      "platformSha256": "facb7a4c438b3673eda8f8a773c0fd36aa65123014d409c0b060858e93103936"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Lease/PostgresSystemLeaseOptions.cs",
+      "sourceSha256": "1eb84acf03aa445c05c00238e52eb979ee5e384710e0f79064c1b53eec2b1d50",
+      "platformSha256": "2dde9d21b052254c5e21c5d7ba2dc94adbdb7310f42738bbd5aa5a52568b00ed"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Metrics/MetricsExporterFreshnessJob.cs",
+      "sourceSha256": "5431c8560d8484e637d6ca22ac702d5db0c43a9fa061aaf383bfdccaf2ea12c5",
+      "platformSha256": "05292ed86b3d4470ec5587bde561a4060c86dfdfe32a0471f9f48d60b650b590"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Metrics/MetricsExporterHealthCheck.cs",
+      "sourceSha256": "d529ac1511c16ef4a463cbae19143601a40fc445e5474a99c707b55b549ac4cb",
+      "platformSha256": "bbacc0bf38e149444fad9a8d02ba3576a88f6359f1c867c86675bb51e976581b"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Metrics/MetricsExporterService.cs",
+      "sourceSha256": "41fd23a019b0b8eab0e76ecf9730b53fe7d2e803dd8cdef3daf56558ec9260b6",
+      "platformSha256": "5d146566502e7c1bf852a24fdb228f67765ab230de59fdefad1b5ef543c375eb"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Metrics/MetricsRetentionHourlyJob.cs",
+      "sourceSha256": "76f22332c9de0ec77ae22e0a5d41fc8aa9ce3aa8ae714fdfb126f24fb4608526",
+      "platformSha256": "fcea0a3f22e51d814ecbe28e04bb78236787ca3d89f240866ae0eaa7a8229c6a"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Metrics/MetricsRetentionMinuteJob.cs",
+      "sourceSha256": "a24ad65b5b4fee8fb1536c3d1d3086a6a26763bc61ea58faa3af2221e8491cb9",
+      "platformSha256": "339c93f612a85198e0f128739cbb64b00cffefaae69ef63eac9346394d70f123"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Metrics/PostgresMetricsExporterOptions.cs",
+      "sourceSha256": "892a101878320e1d64fd2b65348a778fa2290c85e2a25b08ac925c9ebbc7b171",
+      "platformSha256": "18b984142e172573bb8bd2e10acd9c13fc805e02b91d1dd12e153afaa3a60e6e"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Metrics/PostgresMetricsServiceCollectionExtensions.cs",
+      "sourceSha256": "720e98179d70ed73c918f38c3a4f39d594332d2775558b3ee90bf46f9f56b793",
+      "platformSha256": "481d656fa33813fd7f3b41a205b916b2ebd3a5a2db19b794ddb93763da1cf88c"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/ModuleInitializer.cs",
+      "sourceSha256": "42ff2ac8cf3b63a81026d85966eabd725885162b16ac9cb47e38e00f43ae8b46",
+      "platformSha256": "e49bd53df5fc566cb8fae53995f45b3f79fea53471b712e32b0e3909dd56e917"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Operations/PostgresOperationOptions.cs",
+      "sourceSha256": "8fe39defdb37ee96b5550407df09081dde70d81ccc47946ffde3956675e3b188",
+      "platformSha256": "fe88d95458e8879f707ea02471c43fdb5fbd1c056ad90d70b7c222bb558371ae"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/OptionsValidationHelper.cs",
+      "sourceSha256": "e36d3ec8279a6b7e632ee8fd3f742b3085e480f0b38c869ff3689498ad0847ba",
+      "platformSha256": "cb008af6bebf3a557cc710a9361ea375cb709315dc7fd28afef1a52787bd413e"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Outbox/ConfiguredOutboxStoreProvider.cs",
+      "sourceSha256": "933da9cdbfaafe51ee3e95ef571758b678d9a573df788880a48dce09510a7b95",
+      "platformSha256": "2f1bb1793cfea163504df2153147335160a82d9fef899a56ce9e936ca589eb58"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Outbox/DynamicOutboxStoreProvider.cs",
+      "sourceSha256": "f310059821badd91dce4a8c0d2f06dabb55c85961cbd3dc1e8fd8a86a2fdac4b",
+      "platformSha256": "9709b66e0747100d323776c4ddd5378a625a0b4a44ff15fdb8449fd96771eb83"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Outbox/MultiOutboxCleanupService.cs",
+      "sourceSha256": "692c9de46f303c529f8330ecda08c2a53537987be2f7f32752af24b244d59c20",
+      "platformSha256": "8a9e128b355145088d13d99427f43e9ee76e83adbf103ea53d04a9097f7793dc"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Outbox/OutboxCleanupService.cs",
+      "sourceSha256": "de342825c4373021ca65c0d02ff16247f85b38c1161655460d32fb7f670d218d",
+      "platformSha256": "21069f14bdb134c8a09f391f179d389f938a7284b5d8bf87038b6aff32a9bda5"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Outbox/PlatformOutboxStoreProvider.cs",
+      "sourceSha256": "f8739b91d19b655b75cf2df4ada7fa24f8d24a3f8f07efd0ca87031807a467cc",
+      "platformSha256": "82bb30f816c5fb9ece5271f1bd4878138dd0bd694ebc40cc17a883908aac35e3"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Outbox/PostgresOutboxOptions.cs",
+      "sourceSha256": "347cbcc50827eab2ad59139a0e9c2966e6e455c8bed500a069d671a9ddd4f929",
+      "platformSha256": "caf5992f1037f3802dc0f21fe6885155896f6ad1ef67fa2d600eb6bdcb30116e"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Outbox/PostgresOutboxOptionsValidator.cs",
+      "sourceSha256": "0499b0a4e068f1f10697189cedd8f04c3cb2c502d042297e1249aafbf6c8213e",
+      "platformSha256": "c35a86b2fedf4bb1b629dfa25c238c34e9332c9a479e91500161a89e81ae3d52"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/PlatformConfiguration.cs",
+      "sourceSha256": "a0411a0f72ad00909cad5007e501b83bead27edae1de166b138b0ffc4a7ae46a",
+      "platformSha256": "caefcf77e58dc7529ab16a9a9b36043b413e420bc589a4898a0e1a56ec1cc7b4"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/PlatformLifecycleService.cs",
+      "sourceSha256": "6955a5dfee3657f5464da739509914f665e90d4cca91adc3d20f98df92230df4",
+      "platformSha256": "ae8798f4184c022dd535b4584992870425b2061743a665cd383de37754875007"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/PostgresPlatformFeatureServiceCollectionExtensions.cs",
+      "sourceSha256": "b335f2432d15484354d2c03ecb19e189efcaab206345930f4ac86b661515df68",
+      "platformSha256": "a759e6afc84f8332dbaafb3ee0254eb498b899fea33a95246889f75432e298c9"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/PostgresPlatformOptions.cs",
+      "sourceSha256": "3927d3f3df6d3da902bc7369f6e23d23326cad186cfb79a1afb4ea8a267d45bc",
+      "platformSha256": "61202ef01cbd33d3e5a9481381bcca5636f746b13a7894b2e5115d2526945f86"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/PostgresPlatformServiceCollectionExtensions.cs",
+      "sourceSha256": "3b05d35b682be9b82963e7e704bb6c685331eb81f3da80c5305db02961cac819",
+      "platformSha256": "8dfc9ae00f488f5dadd1dc9266b0d125dc3b4e257ced4e63ba3edd294cc0afc3"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/PostgresSqlHelper.cs",
+      "sourceSha256": "e8cab0cd1319aa8a79f0421f7a88d2a37772afb4a5d22aab8e4bd0e433b89d6b",
+      "platformSha256": "30e9e597ab21ac52e6e08683bc48be0899401ccc7aa2f38018946259b2904205"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Scheduler/ConfiguredSchedulerStoreProvider.cs",
+      "sourceSha256": "0b3dd49b2002219fc8f0b951def063efb38a58ba7fc58320ba25409e3dc7d50d",
+      "platformSha256": "0504586ae70efb52a5844d843e75f6b1ae08570960b74b1b2c0b1f8e4a7e9bb5"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Scheduler/DynamicSchedulerStoreProvider.cs",
+      "sourceSha256": "fa70f0ca4474261448429274df2251506e46f579bc3ca8340cf822b1bf4a8f67",
+      "platformSha256": "7060852bf60e938ae7403f7e5fe3ca50e881ab1b724d368814a219b5c52e4080"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Scheduler/PlatformSchedulerStoreProvider.cs",
+      "sourceSha256": "8bb457b227e3fa072d496b0d788147704f69dd81f642368c0437ae28e9a018e9",
+      "platformSha256": "d8c19de1377366b23da6d88073a0f83964fe14dcbbcfc11d4368477c2492d0f7"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Scheduler/PostgresSchedulerOptions.cs",
+      "sourceSha256": "2b51e80619dadae4b2b3a14218c03fe1ccd3f6ee9af8bd5d7bf0b64207005892",
+      "platformSha256": "101bc9a98faff222b79fe7c6fe7ac7aff71a12dddcfad06463d52ef98b09f08b"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Scheduler/PostgresSchedulerOptionsValidator.cs",
+      "sourceSha256": "9e5fb438540eacad8dd961eeb09b52c0027a044c88584a3948681ba83d25c47b",
+      "platformSha256": "c0744cd993a93a1bd85a267f2f974a4a6b4a84516fea585837ee233181c4953b"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Scheduler/PostgresSchedulerServiceCollectionExtensions.cs",
+      "sourceSha256": "ab23f19aa056aac70655eec08ba033f36eeecee05d295997e427b50ed01758f6",
+      "platformSha256": "45b7fb5b0343c49b0c4a98b2931ca15726eef5a7aff7f693d57919e7f416aa38"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/Scheduler/SchedulerHealthCheck.cs",
+      "sourceSha256": "bc5a3b1f8dd100e40be52ea13137fe567f2ac11b6c24554383ffdafd1ee4769a",
+      "platformSha256": "6ef7c79b3189db3a3800d307fda0c2fa655785e047ce78e5c48997a52ee6e386"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/SchemaMigrations/DbUpSchemaRunner.cs",
+      "sourceSha256": "18b901454e44b3220d9e2779ac6d3190a86a2169cd65aabb285a1383ca151aab",
+      "platformSha256": "ac697a4f3d57d2c5213b7a8b87e36007159caf33fec2e1a41da88b4b5e65cade"
+    },
+    {
+      "path": "src/Incursa.Platform.Postgres/SchemaMigrations/PostgresSchemaMigrations.cs",
+      "sourceSha256": "72592f8c201b626c915193dfa6a2a7cf7e310943b754e93a3099e859990f4545",
+      "platformSha256": "9f0344d51353abd24ed7ef0ef1c3fc8140a756473a5ac8bbb746eb79d9cf5b2b"
+    },
+    {
+      "path": "src/Incursa.Platform.SqlServer/ExternalSideEffects/PlatformExternalSideEffectStoreProvider.cs",
+      "sourceSha256": "84b6c756c1af8a94df79c02dfaa845b606415a98b6fc2a2316d56273667acbfc",
+      "platformSha256": "4298fc3174d81b8855ed9e5057bc8417987f4c7280013f69d8f0a5d2fd36d42a"
+    },
+    {
+      "path": "src/Incursa.Platform.SqlServer/Fanout/SqlFanoutCursorRepository.cs",
+      "sourceSha256": "21d31643cad631645fe153796585d6e18b5c973db55c3fee8d120f7dabcc092d",
+      "platformSha256": "cd6cf6e9d569e2bd61b7a5aed556bee30c65eb9103cf2d19c52c6077704f95fb"
+    },
+    {
+      "path": "src/Incursa.Platform.SqlServer/Fanout/SqlFanoutOptions.cs",
+      "sourceSha256": "f89c4d3f86ce6409661e33ca0b4e57de49ac9b2dae05580a197efdf7824fffcb",
+      "platformSha256": "a32abf5662c210afddfff7818a46b85bbb4bfc5e8e4e949d19bcfac16e0b222e"
+    },
+    {
+      "path": "src/Incursa.Platform.SqlServer/Fanout/SqlFanoutPolicyRepository.cs",
+      "sourceSha256": "76f3d26b1f033d0d0526fbea157952b74c17643fe47941944e5aa2159af012e5",
+      "platformSha256": "cc5dfd6ccfb1afa869c1866c682c1fa2701d8b910b35ef7700bca0c0ca668a40"
+    },
+    {
+      "path": "src/Incursa.Platform.SqlServer/Idempotency/PlatformIdempotencyStoreProvider.cs",
+      "sourceSha256": "ba21e461fd936debcaf11d6d9fda3d59eef064b370025934282f9b02df5f2063",
+      "platformSha256": "a4f23c7010a8f16d345e8f5f7ad80340ef61b6f24c27847f016a4659cc90f97e"
+    },
+    {
+      "path": "src/Incursa.Platform.SqlServer/Inbox/PlatformInboxWorkStoreProvider.cs",
+      "sourceSha256": "9959da5f02ae49cc7ed6c4a57a9f99ea63adbc77d0f9573ce7e95c4b0ef169dd",
+      "platformSha256": "7eb91fe5d7f442d6446e9565da1c672c97628bdcec77fdcc836bb8c263c997dd"
+    },
+    {
+      "path": "src/Incursa.Platform.SqlServer/Inbox/SqlInboxOptions.cs",
+      "sourceSha256": "4ad31e6a8aebd54e549d77787b0f3d148dc138d0d20de4f62e2a67168319d45f",
+      "platformSha256": "3c6b5f6ad7d8ecbc3f00592a9032b6a3f270294e9914f94e8305ac73bf1cdad4"
+    },
+    {
+      "path": "src/Incursa.Platform.SqlServer/Inbox/SqlInboxService.cs",
+      "sourceSha256": "67af5ef097d8d1507d481642047389e9aa7e4f387c2f3c5bece74c501d466a94",
+      "platformSha256": "34436c97be4402010c451b073e388f63ceab6584764116e618accd839bd00637"
+    },
+    {
+      "path": "src/Incursa.Platform.SqlServer/Incursa.Platform.SqlServer.csproj",
+      "sourceSha256": "037daf1e36f60eacbb2da3bb100df81bbce1686427e98453cf33fd57c7b9f666",
+      "platformSha256": "df688aaa1bb7e5ea238419abab4f64f7026745b35c43dd42981a7268c9c366a7"
+    },
+    {
+      "path": "src/Incursa.Platform.SqlServer/Lease/SystemLeaseOptions.cs",
+      "sourceSha256": "21405a9972484e00c14e6c2e185897acd12d682169ca30af379de6d2da8fbd14",
+      "platformSha256": "c1fd574dfb4a0d1a296129e7d551b9542bfae7a450912747ee52f3f77a773a96"
+    },
+    {
+      "path": "src/Incursa.Platform.SqlServer/Metrics/MetricsExporterFreshnessJob.cs",
+      "sourceSha256": "99e2549983859b95350056c1ab751bdffb806d54825ff937fa93f7b69317e6ab",
+      "platformSha256": "3aa894eaa65123c877f3cc806ba26350737f2f716404466b678058a39d3645a1"
+    },
+    {
+      "path": "src/Incursa.Platform.SqlServer/Operations/SqlOperationTracker.cs",
+      "sourceSha256": "cdcf4d603908739988b06dc9092d28b13f5b2e474ffb595f780e63c341e157a7",
+      "platformSha256": "efb7df6451a56cec7fccd569554408d13fc8972e89bb0ef5446fae3ea4efb40d"
+    },
+    {
+      "path": "src/Incursa.Platform.SqlServer/Outbox/PlatformOutboxStoreProvider.cs",
+      "sourceSha256": "700407d963cf3f52379aaa747c1fc935431ebc324d76905a01424d2ba01c066d",
+      "platformSha256": "dba62ef88dc3b1d1642fe535bbfe49aa8b925eaa86f41686a81144dce26c04bf"
+    },
+    {
+      "path": "src/Incursa.Platform.SqlServer/Outbox/SqlOutboxJoinStore.cs",
+      "sourceSha256": "776205294c6b3a349abfc2ae3ee3891425e89b22a65e647c109b282a919b9333",
+      "platformSha256": "57add00ddd96f45dc5a07eaab0a74983110a9e4e1d8bc247dbbb2daec5a93972"
+    },
+    {
+      "path": "src/Incursa.Platform.SqlServer/Outbox/SqlOutboxOptions.cs",
+      "sourceSha256": "698a3e7eda8276a8f9cef0327b24a7acf10f46cc1cfd1251cea63e2398bde9c0",
+      "platformSha256": "e877fd34c281ac7fb723568f6956c3372a0c427d7281ec352c13f8d4bac4fdd8"
+    },
+    {
+      "path": "src/Incursa.Platform.SqlServer/Scheduler/SchedulerServiceCollectionExtensions.cs",
+      "sourceSha256": "d4a08b4227d04e771c9dcdb051872cd65682a1e1c798d6eebdd81904d1729ea0",
+      "platformSha256": "66e04236a0045825e529ae3e5dc4c58df302be5321ba3aaf0fba1da2ad174d80"
+    },
+    {
+      "path": "src/Incursa.Platform.SqlServer/Scheduler/SqlSchedulerOptions.cs",
+      "sourceSha256": "80e74987f7052f22ebfe46d56681f8f5650541b1a77ef98cbb24cf4f29408f5e",
+      "platformSha256": "1ad47437f8fb10e1b006b9d41b617d1d4b8dfa863c001a6733af252c2e2e4858"
+    },
+    {
+      "path": "src/Incursa.Platform.SqlServer/SqlPlatformOptions.cs",
+      "sourceSha256": "12be973b2a0bd5b71847643a3b6bb05b969f896fc481a1a0af6a6b8690900f1b",
+      "platformSha256": "729ae9156a416a5f1c0e02273ad630dd8e8b23ff01e84fe55d8543e137979c07"
+    },
+    {
+      "path": "src/Incursa.Platform.SqlServer/SqlPlatformServiceCollectionExtensions.cs",
+      "sourceSha256": "2c22fee48f7bfed9349008f82b9ed883c8acee90b2c0c64eca6fc634cacd29b6",
+      "platformSha256": "94e1cb00c9281a94bc742a3694db1b9c27b16c2a5b8402c0659ee2b88fd8ffe1"
+    },
+    {
+      "path": "tests/Incursa.Platform.InMemory.Tests/Incursa.Platform.InMemory.Tests.csproj",
+      "sourceSha256": "ada1bb7a3b01e753306b8d6340ace11f6c04895b30fec6f75b2f00acbb476a9b",
+      "platformSha256": "c7a1fac718ff62d1bcb2b50788924fb9de624f6f99a2fa85089c0e3489935526"
+    },
+    {
+      "path": "tests/Incursa.Platform.Postgres.Tests/CustomSchemaIntegrationTests.cs",
+      "sourceSha256": "91fd9a896fcf190defda11dfb37862d7cdc976ebd6057105434cfbec7e490c9e",
+      "platformSha256": "259bfbf777489142d1a5b423fd80095b76ed92b12a0ce85812513680b72e0657"
+    },
+    {
+      "path": "tests/Incursa.Platform.Postgres.Tests/DatabaseSchemaDeploymentTests.cs",
+      "sourceSha256": "6d864642822278199ff80373478766a61ba2e6058d5a49d329e938aaf88dd64d",
+      "platformSha256": "61241b7d604a411cddfb8093917f9debc40ccc2e710c9d84c42cf1756915d1dd"
+    },
+    {
+      "path": "tests/Incursa.Platform.Postgres.Tests/FanoutCoordinatorIntegrationTests.cs",
+      "sourceSha256": "0ed1cabdfc2418b794643d0ea1b2dc3b580051a767d197de812eb37f52dd9f54",
+      "platformSha256": "255dcc1b559e558b15fb38f867d3713eb7d5b4402fc3626df987726765a5d4e1"
+    },
+    {
+      "path": "tests/Incursa.Platform.Postgres.Tests/InboxCleanupTests.cs",
+      "sourceSha256": "8bd7194a2aa82c4d92fc2970b0b28b7450697510e834c1f2a4f816e55afbcf90",
+      "platformSha256": "4e01ae344f62695f0e4af96a27945c0da99d4b0fe7c5e2c91cfd0c647374aa12"
+    },
+    {
+      "path": "tests/Incursa.Platform.Postgres.Tests/InboxDispatcherTests.cs",
+      "sourceSha256": "89ca39a6c7aa4afbc04eb9464ecd7a3a1c57c9d9f8d783994968a52ed3a12125",
+      "platformSha256": "e6dc90c84d18ef5018e6fcc4095cf9195643c90a6bf6e8a1aa00625777230436"
+    },
+    {
+      "path": "tests/Incursa.Platform.Postgres.Tests/InboxIntegrationTests.cs",
+      "sourceSha256": "b3ab4c962f434e1d4fce6142dbcfd64337f26942c89236f2a37eef761ad6e339",
+      "platformSha256": "9a6668a503a59ed2406bd79618dc3dd95b325df97f35937c54a39dc76872ecce"
+    },
+    {
+      "path": "tests/Incursa.Platform.Postgres.Tests/InboxWorkStoreTests.cs",
+      "sourceSha256": "5c7ede262d04c723988b9fe414408c9b637ea580564ca524831d846a7efe543b",
+      "platformSha256": "e9a2f0c82edeb68eb743e71c5a1991e15bb31314f8e2c2fcf85ee340636d23c4"
+    },
+    {
+      "path": "tests/Incursa.Platform.Postgres.Tests/Incursa.Platform.Postgres.Tests.csproj",
+      "sourceSha256": "07aa3a8421f6f571987de7821aac9860ecde2cdc122467ce1ce0eb15c25d8ca6",
+      "platformSha256": "35a14654528aa77f7a67e3359154dbc3030b7deba935ca1064d043bd38bc42cf"
+    },
+    {
+      "path": "tests/Incursa.Platform.Postgres.Tests/JoinWaitHandlerTests.cs",
+      "sourceSha256": "cb5c96ffc67e85caf3d3eda084dafb2260d89c44f3c7d5703483d60ab2d33f07",
+      "platformSha256": "5991c7ea554d44af74bffb3deb502f6ad4fce7bfe3b022cc1303044ee9702c5b"
+    },
+    {
+      "path": "tests/Incursa.Platform.Postgres.Tests/LeaseTests.cs",
+      "sourceSha256": "cd5b9e668ca57ec46500d237a13c13a811b00a78200211a0e951a191ac14e5d2",
+      "platformSha256": "60aa8820f7c78fc2e7cf0ae88aec0cf269676175b619ce6be3a2bf3005ae67c6"
+    },
+    {
+      "path": "tests/Incursa.Platform.Postgres.Tests/MetricsSchemaTests.cs",
+      "sourceSha256": "cbd03e49871d36bc1989527a423ce1268905f0ab8d1b5153571b9c3341817724",
+      "platformSha256": "a22e68b60b74134c9eaf37cddc86e5bead6a4a8b973c3d895a8f1b01068face2"
+    },
+    {
+      "path": "tests/Incursa.Platform.Postgres.Tests/MultiDatabaseControlPlaneIntegrationTests.cs",
+      "sourceSha256": "71b55f006827cb748cc93fef6fac6aaeec32ee222281a03e88ba59c878392231",
+      "platformSha256": "f5ed872405bf671130613c5ba885de9723682f759adf8beb0caf40ae0cca947e"
+    },
+    {
+      "path": "tests/Incursa.Platform.Postgres.Tests/MultiInboxDispatcherLeaseTests.cs",
+      "sourceSha256": "417be85263ce575c68d1e86fe7fb27065eb5f0549a201563cb97fdd18af58a77",
+      "platformSha256": "3a445597d464dda6e95333499d6cd3db42d3b6aeafeef7d4b4efda493dfa92b8"
+    },
+    {
+      "path": "tests/Incursa.Platform.Postgres.Tests/MultiOutboxDispatcherLeaseTests.cs",
+      "sourceSha256": "87dea41c0bf638a361bbf10881ac95e05b0f2754be81e02f8e7696d09ab89c40",
+      "platformSha256": "0cc1312054a3bcd41e270bd11c21a92ee66dca3bc163dcedce4173b7e548c2d4"
+    },
+    {
+      "path": "tests/Incursa.Platform.Postgres.Tests/MultiOutboxDispatcherTests.cs",
+      "sourceSha256": "918323538320ac2a4b277561457efbc1a312a8e4060cb2453aba5d47fe9d3c2f",
+      "platformSha256": "df3cb68c892bba6bdbfc98446f840ab7a724d552ecf22678f6579ff71ba9eeca"
+    },
+    {
+      "path": "tests/Incursa.Platform.Postgres.Tests/OutboxCleanupTests.cs",
+      "sourceSha256": "1c615f627941c004851c8ebf9efa4f79e838eb8fefbef90605900025ab5f5513",
+      "platformSha256": "2a8ab0c10a4892c2972006888adcae9d3d6ceff2d20af5066782e2f1727e0667"
+    },
+    {
+      "path": "tests/Incursa.Platform.Postgres.Tests/OutboxExtensionsTests.cs",
+      "sourceSha256": "3acc88156c01323baad95c95466704f1760a7491fcc3b6ccc9cd77f169ffc417",
+      "platformSha256": "7a215a2248afb79e491e4dd4f93dff678c07bff9f178d63655a7888ccfe696fa"
+    },
+    {
+      "path": "tests/Incursa.Platform.Postgres.Tests/OutboxJoinTests.cs",
+      "sourceSha256": "4e05960bec6cecbe946a74df3ef6325c2b2e0570bae1ab3d72f6b8ce3aee95b4",
+      "platformSha256": "5114d10442b99fa7293586760ffc6ac33b88719af507d1b64da4dc17a03023ab"
+    },
+    {
+      "path": "tests/Incursa.Platform.Postgres.Tests/OutboxWorkerTests.cs",
+      "sourceSha256": "9cc0aeb594668e64dbb560997e3635c26a6b9653f54d7fa81e89f64160dd70cb",
+      "platformSha256": "7ea3c91ba81fd8ebeb5f4cd55f16df783763a65b2c02fac2a4367b17eb0c2684"
+    },
+    {
+      "path": "tests/Incursa.Platform.Postgres.Tests/PostgresAuditAdapterTests.cs",
+      "sourceSha256": "6812a3573d9d20695fc17a36630e85c6ea02db80b90bc739c8aa63bae4345eaa",
+      "platformSha256": "7b21c21f336fa774a245f5e8e1588a76a6314554c034023606e2d23998c99127"
+    },
+    {
+      "path": "tests/Incursa.Platform.Postgres.Tests/PostgresCollection.cs",
+      "sourceSha256": "a005823d240c6c925828097cd46fcd20fbda9c8dd0711785f8db4f3dd26dd019",
+      "platformSha256": "627b68069b3996e2d75a11cf50074cae6880e9581c70264d1e7d86849dcd6463"
+    },
+    {
+      "path": "tests/Incursa.Platform.Postgres.Tests/PostgresCollectionFixture.cs",
+      "sourceSha256": "376df599663c4abd652d4392aaf6fcef92d422fe4f502b6bf65315fbb5ff4fba",
+      "platformSha256": "4357f296c22d1fe2609569c590e81d318e6ce99acd2725bbb1a664fd2f426120"
+    },
+    {
+      "path": "tests/Incursa.Platform.Postgres.Tests/PostgresDapperTypeHandlerTests.cs",
+      "sourceSha256": "28384120518bdc70823dbcff1fb6025b02f34f6c4220a4c6ac4ca6a176ea4e95",
+      "platformSha256": "e63d907a2e6658d83d5924bd6885041bdaf7f2dace8b760048698fbe55335d4b"
+    },
+    {
+      "path": "tests/Incursa.Platform.Postgres.Tests/PostgresInboxServiceTests.cs",
+      "sourceSha256": "38779685d9e1c907b17fe07bd2bc4fbdc869761e92d2acaf2e62d7639f248193",
+      "platformSha256": "547efa2c5394e3f6d04867b994662cb5227d127e9ec10f9849e90beaacbf4e94"
+    },
+    {
+      "path": "tests/Incursa.Platform.Postgres.Tests/PostgresLeaseRunnerTests.cs",
+      "sourceSha256": "0083ae0885c42afdfd8540b34e724ca4f0cfefb8fb3ee041102dd21a897952ae",
+      "platformSha256": "2f7bab19f50a08f0caa20d3cb78b74e68e4e4b413abdfb0825597c8cd053b576"
+    },
+    {
+      "path": "tests/Incursa.Platform.Postgres.Tests/PostgresOperationTrackerTests.cs",
+      "sourceSha256": "2c681e9ed95b6299ef053cd1e43a42e0db496d57ba962ba6916b313a21ac66e2",
+      "platformSha256": "dc1e53599f03ec9f71b41b2758c3ab1e6c88386c636d8a796978f3b9ce3a62db"
+    },
+    {
+      "path": "tests/Incursa.Platform.Postgres.Tests/PostgresOperationWatcherTests.cs",
+      "sourceSha256": "5821b784acd46e315dafa98f7741cfa7409b5f5b8ca24bdc545f821508e1a9bc",
+      "platformSha256": "e79ba28daa8bdea958d70576b1e1bb1061cbeb5e8f517c299aa31033dc08bbb5"
+    },
+    {
+      "path": "tests/Incursa.Platform.Postgres.Tests/PostgresOutboxServiceTests.cs",
+      "sourceSha256": "3cbba03830e89c91e03b23c9a467d166f20aaffd35ebd7c6bb37ef3cbf64b8bd",
+      "platformSha256": "7f1efd890b0463628e718153f73bf1fb561214e8994248ef2c9eaeacd3d0abc1"
+    },
+    {
+      "path": "tests/Incursa.Platform.Postgres.Tests/PostgresSchedulerClientTests.cs",
+      "sourceSha256": "99358422c09f9f28a41d0f24e257bdb8d15e0d0566169dbf9072c09225d1f9fc",
+      "platformSha256": "e6510eb20852ec2e89c16972d39e0458e0bcdb6467fdbca0201096ace2fbbc72"
+    },
+    {
+      "path": "tests/Incursa.Platform.Postgres.Tests/PostgresTestBase.cs",
+      "sourceSha256": "090175f93e06188c3b8f7039c280bf536b2c3c8a45b06aa0951fcc7c9f620df8",
+      "platformSha256": "cd2e998469f9c0eb731f8bb2b6acadaa8ab34cb78980c603dd19388e5ebfd366"
+    },
+    {
+      "path": "tests/Incursa.Platform.Postgres.Tests/SystemLeaseTests.cs",
+      "sourceSha256": "4bca63721405699344e7c6c87789a4a299258819a270dc56963b39479bd22de2",
+      "platformSha256": "b0b082a4182e1ff7b173158655ef06bc0fb859a9f3ed34d06c93e0668dbd23b7"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/ConfiguredLeaseFactoryProviderTests.cs",
+      "sourceSha256": "825541ee87a12729d40c8f12b39844e3144c8a30827144882ff60a7fd13be7aa",
+      "platformSha256": "908204174f0203061917ce89d5a6e02b46be555251a41415df86dd8436b0982e"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/ControlPlaneConfigurationTests.cs",
+      "sourceSha256": "e54d69866260620a4fc5c28ea67f675e9ee5b268ac8e5ffcbe28332311cbcebe",
+      "platformSha256": "924e0ebb63d66617399c9ac43862a249d34d92d439a217e9e03a207a717657eb"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/CustomSchemaIntegrationTests.cs",
+      "sourceSha256": "b78824a939ef506000d1d72ea4a9f0ae7f179af1fef38d20ee12019894918fb1",
+      "platformSha256": "863d3f855d6c5e9fac521975f5c7b4865c458e83551c0083583b1475aa85ee43"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/DapperTypeHandlerTests.cs",
+      "sourceSha256": "2230850f42403b0c5bdcf93951b33702b4622af3e4b39952677723c735d5f9a5",
+      "platformSha256": "1c0bb5b56bc2d500579381e0e27f17e67db13fd1018764ff0ab5b0fe67d34d38"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/DatabaseSchemaConsistencyTests.cs",
+      "sourceSha256": "85dcd3e9123121c457a7204c521205f17078bfd392e3a08256bbb0cdfc8cb264",
+      "platformSha256": "db615f623cf8f9ce5e744abab6e11434906a560219a2c842204518169edf7a80"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/DatabaseSchemaDeploymentTests.cs",
+      "sourceSha256": "bcac3244dcd22afe0a73f97d21e8d77a363b6c0459b4487ea258e35be21851a3",
+      "platformSha256": "fe12da6b040b02a6e09e875388e29113d695506111a890f0e3ab7d203fa673a7"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/DynamicDiscoveryEnforcementTests.cs",
+      "sourceSha256": "a0c53e55b503dc2e9049a285058685e37f8e0c1d366c4c256bcfb4472ca0e456",
+      "platformSha256": "e26c54a9c3aa347aa34741f8bf588b3de09a80ecc6c0839fdfc77640c69ece47"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/DynamicInboxWorkStoreProviderTests.cs",
+      "sourceSha256": "22df242f85c6762cb395e64b4e9a538fc50d78d2c3f09c704b24256bc8d44874",
+      "platformSha256": "a42e62c1874c58fb652f6882c173329a08811448e14b6b8c0d59c3ec714c5a6e"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/DynamicLeaseFactoryProviderTests.cs",
+      "sourceSha256": "803217e070914c75179e1483f63596e5c58af609b46b1305d9fcf153662ff089",
+      "platformSha256": "4c8fc260a08e86d600b36a30f6587d16b3951f86350060f20d92ca69a0825a2c"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/DynamicOutboxStoreProviderTests.cs",
+      "sourceSha256": "adfdbb2c23b0988534212d4de72c3f916be9a4346971762a5890e27890777a6d",
+      "platformSha256": "b861ee115e7bb0627709913611e8ec575c444df1cd4c942d13885b2a73dc6134"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/DynamicSchedulerStoreProviderTests.cs",
+      "sourceSha256": "54b6fba88b9b4d0ed83c9653b8a0c2de3cdfed1fd2da961f8f3314e09047b215",
+      "platformSha256": "7f79083a08cf11c01c78014d36eee8fdcd9aa6e7fb2065c1b9a6799cb6c143ec"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/FanoutCoordinatorIntegrationTests.cs",
+      "sourceSha256": "b1c9979e32af036f161c552b54ec0de32786c5d6457512e05aac865cf3112c60",
+      "platformSha256": "8511296ae14483b60138c99ffe657838df685c9fbf07a74889d63408badb920c"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/FanoutRouterIntegrationTests.cs",
+      "sourceSha256": "f3724dff9c1c90140bdd4965840e4d5ee5fa44ef03d14f115ca5ac1aa7ae7d7e",
+      "platformSha256": "81f54ac07873be543eb6e3e1971f807f881097ee6eed45ed8e8d9c13d6dcacf7"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/InboxCleanupTests.cs",
+      "sourceSha256": "4a5f3e5720a06a316c459ef33b74432a16940ae3c38c2109459df3cd9768fb54",
+      "platformSha256": "465b1c5bda794ef5cfe7cd3ab7ab27b004ed3e3ddf1633c1b6a58ff483a8a6ac"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/InboxDispatcherTests.cs",
+      "sourceSha256": "041bbce129f46dae04ede5714db889adf2579744eb2207067449402e5c33cd9f",
+      "platformSha256": "7114f5245d9d693c208c0e29f7e3cc524f9c73163526a16e3f47a7812871f2fc"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/InboxIntegrationTests.cs",
+      "sourceSha256": "347836ad198992d1f9dded598c9de5dc8b4052ae1c613be3bbd3fe9c483b8fd5",
+      "platformSha256": "2160f354f9fe192b928c6563a1b7db17f7b2e4f96fa1669ea927c9148558b72a"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/InboxRouterIntegrationTests.cs",
+      "sourceSha256": "a924c025aa919f30b459d33e0c61166eff662eab3a0197fb0726f89730947cf7",
+      "platformSha256": "5195d30ad3479cba7be722c864f64e996cd804635776a65b1112c9a1e5d2930c"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/InboxRouterTests.cs",
+      "sourceSha256": "1d920dc8bcc097c49673dba8fdb346a713cf7ea9598cf227c83f230dfc5b1118",
+      "platformSha256": "6073971d155cac4bf073fdbbaa4288fb2bfafe492b00141cfc469ccd67fe8443"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/InboxWorkStoreTests.cs",
+      "sourceSha256": "2cb0a132146e9a38038cef1fba521b6560acf24366491edc5e3b6e82d72ff486",
+      "platformSha256": "b43bd76917edf28db6c065bb1e5d9cb74babb4a85f7a5c3471827b4c959b1afa"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/Incursa.Platform.SqlServer.Tests.csproj",
+      "sourceSha256": "01a5ff6e483e6ae4a071efc147161d0a0d39b09c73a83be80041b587e7925ceb",
+      "platformSha256": "f9e9f81a5c1dac9a362aad596f690ce19fa8c6c68d0c5f6251347810e811af16"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/JoinWaitHandlerTests.cs",
+      "sourceSha256": "8c9f849e1d245d7d54db37954748186b2b6c66fba3eb4f1629b109bce427ca76",
+      "platformSha256": "7f3e64ec7d90a7a6ade65c9328b8b1d8c5ede3aba21e8b656bfe248b9a33685c"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/LeaseRunnerTests.cs",
+      "sourceSha256": "863019e9d636faca2a37eb3034e6e5f5e8919f05a2b2e5fd9b2aa83f8d2b615a",
+      "platformSha256": "cdc1e86102e885a1518b76560caacd6499c0f42fc78eb7223510d9bbb4386623"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/LeaseTests.cs",
+      "sourceSha256": "a49b726d1dd6d9b3e6f7e8871bd77ce7d08706a1893c1e10e556e40ca5a3c6ca",
+      "platformSha256": "7f262ccf707d413329af2f3c409a41dd8f5e04127f4d921042974629fdd1344b"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/ManualSchemaExportTests.cs",
+      "sourceSha256": "646983e1d68ea4b8346e18b0c3e727984f74c7cc3ace7075d99f42b8edbf8b9c",
+      "platformSha256": "988c710bce9d553d1809d768b646a59b64087848c82e79e31cdd682b569914d8"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/MetricsSchemaTests.cs",
+      "sourceSha256": "ad8a5b83d03a02d43183b8217e5f8497441b38ad54fe5339e392fb6d062f1b8f",
+      "platformSha256": "d4fa02b159914fa68dfdcddd335065c0d46d8203a381a0db725a90fba2973787"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/MultiInboxDispatcherLeaseTests.cs",
+      "sourceSha256": "670da54a62b1719ac60d94ce2188dc89d81fb163708c41476c2bee24c4c834cf",
+      "platformSha256": "48b2911e7583ba200373297b21ca722bc8d49885d665a31b2bf9e9b3ea5703df"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/MultiOutboxDispatcherLeaseTests.cs",
+      "sourceSha256": "ee455c8d9257da9e26f93e909c313c84185a379027043ea762bd53bfae1edc7c",
+      "platformSha256": "8465003ae436f433b29ada6b37a1ef12ebf2bf3154dd1abce9c8c4e61f9c3198"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/MultiOutboxDispatcherTests.cs",
+      "sourceSha256": "77bd644916a4b0d5b4c8f4b8f7ed7d747870ed5c11013638ee930386c515d9cc",
+      "platformSha256": "05bf35f821977b2c1e2057d6e1dbaae58650f41d1e43833a681f3becf858189d"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/OptionsValidationTests.cs",
+      "sourceSha256": "2293b6b9e3aaf331b1cdbd4efea916ab89b2b8dab610f3b0aa6aa75285c6a304",
+      "platformSha256": "fb6836ae6de0e4991a34798b9b055d18494db85d19f24b96c25911d2e82d43bb"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/OutboxCleanupTests.cs",
+      "sourceSha256": "68cade3bd67f27e336439390e9306c979630c28395c2ea760a0b3d1d3deec773",
+      "platformSha256": "f6d714d4acc81fc01ab4ca596c71b321dfb5679a3bedc056f057a6177a364b4f"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/OutboxExtensionsTests.cs",
+      "sourceSha256": "a8a9de05a606bf54b0e02e3e0e66086108313b0396800b29d1b29e993e3ca0ee",
+      "platformSha256": "5af6851f8780f7c65961723bdd04db2b6c1ebc1871ed88d0240c21242d3e541a"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/OutboxJoinTests.cs",
+      "sourceSha256": "9dea08666f847037839f6b9359023369dcc14be8b3a9f894942c0da6b631d616",
+      "platformSha256": "afdb292d0f096e92438d355e8c9b8b5bce11a3ff8c52fde37a19f625bdff02c1"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/OutboxRouterIntegrationTests.cs",
+      "sourceSha256": "ec0275086df8030dfe5ef0f7ed614b67c0260554789a1c9b4e96bdf742c6ec81",
+      "platformSha256": "139adcaa18b4923177fb7ee6e1a830201e1a7d4ae9e9a3b15317db7aee5fe8cb"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/OutboxRouterTests.cs",
+      "sourceSha256": "870842a180b4bba8dea6327523e860301c6d87074a28d68604834cf1855819a4",
+      "platformSha256": "2057a3a9cbbec26bc20b3989f82ee75ae4a2b7e9b16eada707ebc629e0d0c4f3"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/OutboxWorkerTests.cs",
+      "sourceSha256": "ee6d1d7617de0d4c77d440b66360ab7cba1e04a8d03c2541775efd36f15d20db",
+      "platformSha256": "080492e390f679c66b5043172f8be56d7543edf634ad9b4c5d02940927fb30f3"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/PlatformFeatureAdapterTests.cs",
+      "sourceSha256": "110388bb442ca945dfdeca641171ed05acf4d7dfbcf563713fc63780dc4d2ea9",
+      "platformSha256": "dd4a49111ddbee663b43b1f63cbd2f8332c5badd22fc4166d02235dcee00ac17"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/PlatformLifecycleServiceTests.cs",
+      "sourceSha256": "722ee2f7ef045d164d09f9fbe95a0e0ced20e43e263559f5840b07b101cd37b4",
+      "platformSha256": "6cf64afe707ee57d9b958a11682837fd86e7a789f084cef935c52a744a12dcf0"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/PlatformRegistrationTests.cs",
+      "sourceSha256": "cecf36bca403e3da330973dfb625d8c96563129462afa10b11efb3814e66a941",
+      "platformSha256": "a21d7ad91ba34547678a0d11cb175ae05800c0c549634c7e27a3f0a02468264e"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/SchedulerRouterTests.cs",
+      "sourceSha256": "fd275741ecc73028ab184b4dda3ae646431e439e2867d920e26ee2733bd97c1f",
+      "platformSha256": "e9b0db834a45b9775ac4f5d3d97a2cf655eacbb2cfd3aeda2a557ea3d4c7613e"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/SchemaVersionSnapshot.cs",
+      "sourceSha256": "f7e09d3f629f465db74ebeed1d2b33eb1fa107c8a9d7f87b49c3cf0c1e80d3cd",
+      "platformSha256": "222b782730850110299b23c13f8da24e0bae46dbc57f9e274716065b80f91237"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/SchemaVersionSnapshotTests.cs",
+      "sourceSha256": "fd880b38d1697e64083f0d45107ca8557212afc8cecf094f0d721dc2044bb549",
+      "platformSha256": "3a24208ee51b6344c80095ecd255f248d00b3bcb10dea949d61ee4e0d8c63a55"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/SqlAuditAdapterTests.cs",
+      "sourceSha256": "26245993f4e84ee3ec33a324938ba06eefa2d4688b307197cc89f11fb36e7aad",
+      "platformSha256": "d59c7142ccdbbe00aa21ca88931f62848244a6b6c7c8ddc6145054e8e9ad967f"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/SqlInboxServiceTests.cs",
+      "sourceSha256": "678ea3c37a7cedf0857bae46f892ced97b0065f2ac50597ac93efe63e6fdff31",
+      "platformSha256": "5a87935f00eaec9523ea4746dd8c0082811345d033e3eb3fc838c5823bd289e8"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/SqlOperationAdapterTests.cs",
+      "sourceSha256": "3a184a1e7197eca2e35a3fc7ce944a0771149729945657c0bb5fc1c3c9074a3a",
+      "platformSha256": "850799c9d4b3ac63a5fac8779eae4fb3e5e5ae18a27ef246b85f29922d85be26"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/SqlOutboxServiceTests.cs",
+      "sourceSha256": "26589e5e0bb8aad3dcaa23d9cf6ac7163faf74d62dd2100f2d4d3222dfe79bf6",
+      "platformSha256": "72011f01427809436be2d1a7b2cbe65aec3b94892e1c1eca2f8f0b1ada3ba2ce"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/SqlPlatformRegistrationTests.cs",
+      "sourceSha256": "be9a05487f7da343af9b3749fa4fba90b592a6807a05b270c04be7e51290066f",
+      "platformSha256": "f4de1033494459a6c5fa36511f4a5d43e790e7a54d2e8ba70d4a7923aca5e27c"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/SqlSchedulerClientTests.cs",
+      "sourceSha256": "093496932e95b140e9761de5bc57f367029467a246d10354520efffce97e9195",
+      "platformSha256": "b729d365dead35a2d8396ed5c4a152a2e270b4fb95f082dafec7da2357d2ce03"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/SqlScriptDeploymentTests.cs",
+      "sourceSha256": "c225bcc23bf0cf98539184e22a21aed51a2380725d8496b95310e29219353f9b",
+      "platformSha256": "293ea4c64e6f050c004120316cce8c5ca0c46b5df94a46b2f51402f5ad97c8f4"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/SqlServerCollection.cs",
+      "sourceSha256": "01c27f2fd0d7d944a8450400bbd39ed8dd6fcc297de532a72f3b6a48af40a548",
+      "platformSha256": "d1162b9579500040e63795d447ea51d4a8bc8594a0080b82d6eeb0a60359f659"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/SystemLeaseTests.cs",
+      "sourceSha256": "6995f24ce6bb9de2e5dcf4779cf979145a79f64a6f9ad6f6374d76316fb57682",
+      "platformSha256": "2fc28e9074bd7ed023623e775b590482f0bdafa8d9e0f121e9ebc50eb044c4ac"
+    },
+    {
+      "path": "tools/migrations/src/Incursa.Platform.SchemaMigrations.Cli/SchemaMigrationOptions.cs",
+      "sourceSha256": "f796fd02a35aed1e835de5eb1102bcf49033559d125e8e3b167e5c0fa60fdd47",
+      "platformSha256": "3d65864991572cc145e2309a9f2c734afcf3257ba969c748e72035d4022aff17"
+    }
+  ],
+  "added": [
+    {
+      "path": "tests/Incursa.Platform.Postgres.Tests/SchemaActivationDefaultsTests.cs",
+      "platformSha256": "56bfd61ace9b3ef32af9d95ee6c1c987b37f01560dc67dc9401c78be4d3d928f"
+    },
+    {
+      "path": "tests/Incursa.Platform.SqlServer.Tests/SchemaActivationDefaultsTests.cs",
+      "platformSha256": "03ac7ac65a0dcb2d7adf10af31daf1aa750381080c7331704e73d662ecf8312a"
+    },
+    {
+      "path": "tools/migrations/src/Incursa.Platform.SchemaMigrations.Cli/SchemaProvider.cs",
+      "platformSha256": "ecd1d83fb7e53d20732363fe05d7c5544eb2d6b2507161e6b28f092794c6548d"
+    }
+  ],
+  "removed": []
+}

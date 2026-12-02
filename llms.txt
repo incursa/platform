@@ -1,16 +1,25 @@
 # Incursa Platform
 
-`platform` is the provider-neutral base repository in the Incursa split. Keep this repo focused on shared abstractions, capability surfaces, hosting adapters, orchestration, and tooling that can be consumed by both public and private integration repositories.
+`platform` is the common base and intended release authority for the Incursa Platform package family. Keep this repo focused on shared abstractions, capability surfaces, hosting adapters, orchestration, provider implementations, and tooling that can be consumed by both public and private integration repositories.
 
-Public provider implementations live in [`incursa/integrations-public`](https://github.com/incursa/integrations-public).
+The `Incursa.Platform.InMemory`, `Incursa.Platform.Postgres`, and
+`Incursa.Platform.SqlServer` sources are staged here as transfer candidates.
+They remain non-packable and non-publishable until package-epoch selection,
+PF-M3.1 qualification, old-publisher freeze, consumer cutover, and explicit
+owner approval are evidenced.
 
 ## Repository map
 
-- `src/`: provider-neutral packages and hosting adapters
-- `tests/`: provider-neutral tests and shared test utilities
+- `src/`: core packages, hosting adapters, and staged provider implementations
+- `tests/`: core/provider tests and shared test utilities
 - `tools/`: analyzers and helper CLIs that remain repo-agnostic
 - `eng/`: package catalog and versioning helpers
 - `docs/`: architecture, scope boundary, and repository split records
+- `docs/60-tracking/PF-C05-PF-C06-durable-provider-qualification-2026-11-29.md`: current provider, consumer, audit, qualification, and blocker ledger
+- `docs/60-tracking/PF-C21-optional-distributed-cache-qualification-2026-11-30.md`: optional standard .NET cache profile, existing PostgreSQL/Valkey evidence, and remaining Valkey owner decisions
+- `docs/60-tracking/PF-C21-valkey-test-evidence-2026-12-01.md`: isolated VM 131 topology and connected standalone Valkey qualification receipt
+- `docs/50-runbooks/postgres-test-environment.md`: reusable isolated PostgreSQL test provisioning, qualification, fault, reset, and teardown runbook
+- `docs/60-tracking/PF-C20-postgres-test-evidence-2026-11-30.md`: actual connected PostgreSQL environment and qualification receipts
 - `docs/70-work/`: Workbench-managed active and completed work items; supporting specs and ADRs live under `docs/10-product/` and `docs/40-decisions/`
 - `incubating/`: preserved staging area for code not ready for the public package surface
 
@@ -23,14 +32,26 @@ Public provider implementations live in [`incursa/integrations-public`](https://
 ## Dependency boundary
 
 - `platform` must not depend on `integrations-public`
-- public and non-public integration repositories may depend on `platform`
-- provider-specific implementations should be kept out of this repo unless they are being deliberately staged for later extraction
+- `integrations-public` and future `integrations-private` repos may depend on `platform`
+- the three Platform provider implementations are a deliberate authority-transfer exception governed by PF-M3.1; other integration implementations stay out of this repo
 
 ## Schema activation boundary
 
 Provider-neutral application database configurations default schema deployment
 off. Applications activate provider schemas through a dedicated migration path
 and identity; runtime identities must not receive implicit DDL capability.
+Provider runtime schema activation also fails closed unless the host explicitly
+identifies itself as `Development`; production uses the schema-migrations CLI
+and a dedicated migration identity.
+
+## Durable application commit boundary
+
+- `Incursa.Platform.Operations` owns the provider-neutral transaction-enlistable
+  operation record contract for scoped identity, versioned fingerprint, and
+  retained outcome. Product libraries retain their own domain semantics.
+- `Incursa.Platform.Audit` owns the validated `incursa.audit.v1` envelope and
+  transaction-enlistable local audit writer contract. WorkOS remains a
+  secondary projection; applications own authorization and governance policy.
 
 ## Package families retained here
 
@@ -39,6 +60,7 @@ Core and capabilities:
 - `src/Incursa.Platform/`
 - `src/Incursa.Platform.Access/`
 - `src/Incursa.Platform.Audit/`
+- `src/Incursa.Platform.Caching/`
 - `src/Incursa.Platform.Correlation/`
 - `src/Incursa.Platform.CustomDomains/`
 - `src/Incursa.Platform.Dns/`
@@ -67,6 +89,7 @@ Hosting adapters:
 
 Shared tooling retained here:
 
+- `tools/migrations/src/Incursa.Platform.SchemaMigrations.Cli/`: dedicated SQL Server/PostgreSQL schema activation path; transfer candidate, not publishable
 - `tools/prose/src/Incursa.Prose.Cli/`: advisory Markdown/plain-text lexical findings and readability metrics, shipped as the `incursa-prose` .NET tool
 - `tools/observability/src/Incursa.Platform.Observability.Analyzers/`
 - `tools/testdocs/src/Incursa.TestDocs.Analyzers/`
@@ -76,7 +99,13 @@ Published test support retained here:
 
 - `tests/Incursa.Platform.TestUtilities/`
 
-Moved to `integrations-public`:
+Provider transfer candidates staged back from `integrations-public`:
+
+- `Incursa.Platform.InMemory`
+- `Incursa.Platform.Postgres`
+- `Incursa.Platform.SqlServer`
+
+Integration implementations retained in `integrations-public`:
 
 - `Incursa.Integrations.Cloudflare*`
 - `Incursa.Integrations.ElectronicNotary*`
@@ -86,9 +115,6 @@ Moved to `integrations-public`:
 - `Incursa.Platform.Email.Postmark`
 - `Incursa.Platform.Email.Postgres`
 - `Incursa.Platform.Email.SqlServer`
-- `Incursa.Platform.InMemory`
-- `Incursa.Platform.Postgres`
-- `Incursa.Platform.SqlServer`
 
 ## Authoritative governance files
 
@@ -101,6 +127,7 @@ Moved to `integrations-public`:
 - `eng/Apply-VersionPlan.ps1`: applies the resolved version plan to the manifest and `.csproj` files
 - `eng/Invoke-PreCommitVersionPlan.ps1`: pre-commit helper that resolves staged impact, auto-applies required version bumps, stages the generated manifest/project updates, and re-validates the result
 - `eng/Test-PackageVersionChanges.ps1`: validates that affected packable projects include version bumps
+- `eng/Test-ProviderTransferPublicationHold.ps1`: prevents the staged provider/CLI IDs from becoming packable or publishable before PF-M3.1 approval
 - `eng/Pack-PublicPackages.ps1`: packs only catalog-allowlisted projects
 - `.github/workflows/main-release-ci-cd.yml`: runs CI and publishes packable release artifacts to NuGet (manual dispatch, or automatic on `v*` tags)
 - `docs/repo-split-plan.md`: classification and split plan used for the extraction

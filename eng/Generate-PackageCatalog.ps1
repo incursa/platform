@@ -21,7 +21,7 @@ function Normalize-RelativePath {
     return $normalized
 }
 
-$ExistingRepoSourcePath = Normalize-RelativePath $RepoRoot
+$ExistingRepoSourcePath = "C:/src/incursa/platform"
 
 function Get-RelativePath {
     param(
@@ -58,6 +58,48 @@ function Get-ProjectOrigin {
     )
 
     switch -Wildcard ($ProjectPath) {
+        "src/Incursa.Platform.InMemory*" {
+            return [ordered]@{
+                kind = "imported-repo"
+                sourcePath = "C:/src/incursa/integrations-public"
+            }
+        }
+        "src/Incursa.Platform.Postgres*" {
+            return [ordered]@{
+                kind = "imported-repo"
+                sourcePath = "C:/src/incursa/integrations-public"
+            }
+        }
+        "src/Incursa.Platform.SqlServer*" {
+            return [ordered]@{
+                kind = "imported-repo"
+                sourcePath = "C:/src/incursa/integrations-public"
+            }
+        }
+        "tests/Incursa.Platform.InMemory.Tests*" {
+            return [ordered]@{
+                kind = "imported-repo"
+                sourcePath = "C:/src/incursa/integrations-public"
+            }
+        }
+        "tests/Incursa.Platform.Postgres.Tests*" {
+            return [ordered]@{
+                kind = "imported-repo"
+                sourcePath = "C:/src/incursa/integrations-public"
+            }
+        }
+        "tests/Incursa.Platform.SqlServer.Tests*" {
+            return [ordered]@{
+                kind = "imported-repo"
+                sourcePath = "C:/src/incursa/integrations-public"
+            }
+        }
+        "tools/migrations*" {
+            return [ordered]@{
+                kind = "imported-repo"
+                sourcePath = "C:/src/incursa/integrations-public"
+            }
+        }
         "src/Incursa.Integrations.Cloudflare*" {
             return [ordered]@{
                 kind = "imported-repo"
@@ -123,6 +165,17 @@ function Get-CatalogMetadata {
         [string]$ProjectName
     )
 
+    if ($ProjectPath -eq "scripts/testing/postgres-test/qualification/PostgresTestQualification.csproj") {
+        return [ordered]@{
+            zone = "scripts"
+            category = "qualification"
+            classification = "test-only"
+            packable = $false
+            publishable = $false
+            notes = "Connected PostgreSQL qualification executable retained for evidence collection and excluded from packing and publication."
+        }
+    }
+
     if ($ProjectPath -like "tests/*") {
         if ($ProjectPath -eq "tests/Incursa.Platform.TestUtilities/Incursa.Platform.TestUtilities.csproj") {
             return [ordered]@{
@@ -156,6 +209,17 @@ function Get-CatalogMetadata {
         }
     }
 
+    if ($ProjectName -eq "Incursa.Platform.SchemaMigrations.Cli") {
+        return [ordered]@{
+            zone = "tools"
+            category = "tools"
+            classification = "transfer-staged"
+            packable = $false
+            publishable = $false
+            notes = "Schema migrator source transferred from integrations-public; packing and publication remain blocked pending epoch selection, PF-M3.1 qualification, and owner approval."
+        }
+    }
+
     if ($ProjectPath -like "tools/*") {
         return [ordered]@{
             zone = "tools"
@@ -183,10 +247,10 @@ function Get-CatalogMetadata {
             return [ordered]@{
                 zone = "src"
                 category = "providers"
-                classification = "public-packable"
-                packable = $true
-                publishable = $true
-                notes = "Provider implementation package."
+                classification = "transfer-staged"
+                packable = $false
+                publishable = $false
+                notes = "Provider source transferred from integrations-public; packing and publication remain blocked pending epoch selection, PF-M3.1 qualification, and owner approval."
             }
         }
 
