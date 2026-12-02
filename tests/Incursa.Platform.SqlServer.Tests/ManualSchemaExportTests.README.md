@@ -12,30 +12,37 @@ The test is designed to help maintain the SQL Server database project stored und
 ## Prerequisites
 
 - Docker must be running (for Testcontainers to spin up SQL Server)
-- .NET 9.0 SDK
+- The .NET SDK pinned by the repository's `global.json`
 - SqlPackage tool (automatically installed as a local dotnet tool)
 
 ## How to Run
 
 ### Option 1: Run the test explicitly
 
-The test is currently disabled by default (has a `Skip` parameter). To run it:
+The test is intentionally disabled in source with a `Skip` parameter. A test
+filter selects the test but does not override xUnit's skip behavior. To run the
+utility deliberately:
 
-1. Run the test:
+1. In `ManualSchemaExportTests.cs`, temporarily change the test attribute from
+   `[Fact(Skip = "...")]` to `[Fact]`.
+2. Restore the repository-local tools:
    ```bash
-   dotnet test --filter "FullyQualifiedName~ManualSchemaExportTests.DeploySchemaAndExportToSqlProject"
+   dotnet tool restore
    ```
-
-If you want to prevent the test from running automatically, you can add a `Skip` parameter to the `[Fact]` attribute in `ManualSchemaExportTests.cs`:
-```csharp
-[Fact(Skip = "Manual test only - run explicitly when you want to update the SQL Server project")]
-```
+3. From the repository root, run only the manual export test:
+   ```bash
+   dotnet test tests/Incursa.Platform.SqlServer.Tests/Incursa.Platform.SqlServer.Tests.csproj --filter "FullyQualifiedName=Incursa.Platform.Tests.ManualSchemaExportTests.DeploySchemaAndExportToSqlProject"
+   ```
+4. Restore the checked-in `Skip` attribute before committing any generated
+   schema update.
 
 ### Option 2: Run using test explorer
 
 1. In Visual Studio, open Test Explorer
 2. Find `ManualSchemaExportTests.DeploySchemaAndExportToSqlProject`
-3. Right-click and select "Run"
+3. Temporarily remove the source `Skip` parameter as described above
+4. Right-click and select "Run"
+5. Restore the checked-in `Skip` attribute afterward
 
 ## What the Test Does
 
@@ -106,8 +113,9 @@ If the extracted schema differs significantly from what you expect, verify that 
 
 ## Notes
 
-- This is a **manual test** that currently runs by default
-- Add a `Skip` parameter to the `[Fact]` attribute to prevent it from running in CI/CD pipelines
+- This is a **manual utility** that is intentionally skipped in the checked-in
+  source and does not run in ordinary CI or filtered test commands
+- A test filter does not override xUnit's source-level `Skip` parameter
 - The test is safe to run multiple times - it creates a fresh container each time
 - The container is automatically cleaned up after the test completes
 - This test does not modify your actual databases - it only uses a temporary Docker container
