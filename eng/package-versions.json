@@ -18,7 +18,7 @@
     {
       "packageId": "Incursa.Platform.Access.Razor",
       "projectPath": "src/Incursa.Platform.Access.Razor/Incursa.Platform.Access.Razor.csproj",
-      "version": "6.0.10"
+      "version": "6.0.11"
     },
     {
       "packageId": "Incursa.Platform.Audit",

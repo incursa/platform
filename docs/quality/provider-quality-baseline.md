@@ -12,9 +12,7 @@ This `platform` repository carries non-packable transfer-stage copies of:
 - `Incursa.Platform.InMemory`
 - their provider test projects and schema migration CLI
 
-`integrations-public` remains the current listed-release authority until
-PF-M3.1 qualification, consumer cutover, old-publisher freeze, and explicit
-approval are complete. Use
+[`incursa/integrations-public`](https://github.com/incursa/integrations-public) remains the listed-release authority unless the PF-M3.1 qualification, consumer-cutover, old-publisher-freeze, and explicit-approval gates transfer that authority. Use
 `eng/authority-transfer/pf-m3-1-source-manifest.json` for source lineage and
-`docs/architecture/provider-authority-transfer-stage.md` for current evidence
+`docs/architecture/provider-authority-transfer-stage.md` for transfer evidence
 and blockers. No distributed provider guarantee follows from source staging.
