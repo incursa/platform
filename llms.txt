@@ -62,6 +62,7 @@ Core and capabilities:
 - `src/Incursa.Platform.Audit/`
 - `src/Incursa.Platform.Caching/`
 - `src/Incursa.Platform.Correlation/`
+- `src/Incursa.Platform.Contracts/`
 - `src/Incursa.Platform.CustomDomains/`
 - `src/Incursa.Platform.Dns/`
 - `src/Incursa.Platform.Email/`
