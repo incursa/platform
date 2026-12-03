@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T08:07:56.4316628-07:00",
+  "generatedAt": "2026-12-02T16:53:22.7504721-07:00",
   "generatedBy": "eng/Generate-PackageCatalog.ps1",
   "projects": [
     {
@@ -10,9 +10,10 @@
       "classification": "test-only",
       "packable": false,
       "publishable": false,
+      "releaseGroup": null,
       "origin": {
         "kind": "existing-repo",
-        "sourcePath": "C:/src/incursa/platform"
+        "sourcePath": "."
       },
       "notes": "Connected PostgreSQL qualification executable retained for evidence collection and excluded from packing and publication."
     },
@@ -24,9 +25,10 @@
       "classification": "public-packable",
       "packable": true,
       "publishable": true,
+      "releaseGroup": "platform",
       "origin": {
         "kind": "existing-repo",
-        "sourcePath": "C:/src/incursa/platform"
+        "sourcePath": "."
       },
       "notes": "Hosting adapter or ASP.NET Core integration package."
     },
@@ -38,9 +40,10 @@
       "classification": "public-packable",
       "packable": true,
       "publishable": true,
+      "releaseGroup": "platform",
       "origin": {
         "kind": "existing-repo",
-        "sourcePath": "C:/src/incursa/platform"
+        "sourcePath": "."
       },
       "notes": "Hosting adapter or ASP.NET Core integration package."
     },
@@ -52,9 +55,10 @@
       "classification": "public-packable",
       "packable": true,
       "publishable": true,
+      "releaseGroup": "platform",
       "origin": {
         "kind": "existing-repo",
-        "sourcePath": "C:/src/incursa/platform"
+        "sourcePath": "."
       },
       "notes": "Public capability package."
     },
@@ -66,9 +70,10 @@
       "classification": "public-packable",
       "packable": true,
       "publishable": true,
+      "releaseGroup": "platform",
       "origin": {
         "kind": "existing-repo",
-        "sourcePath": "C:/src/incursa/platform"
+        "sourcePath": "."
       },
       "notes": "Public capability package."
     },
@@ -80,9 +85,10 @@
       "classification": "public-packable",
       "packable": true,
       "publishable": true,
+      "releaseGroup": "platform",
       "origin": {
         "kind": "existing-repo",
-        "sourcePath": "C:/src/incursa/platform"
+        "sourcePath": "."
       },
       "notes": "Public capability package."
     },
@@ -94,9 +100,10 @@
       "classification": "public-packable",
       "packable": true,
       "publishable": true,
+      "releaseGroup": "platform",
       "origin": {
         "kind": "existing-repo",
-        "sourcePath": "C:/src/incursa/platform"
+        "sourcePath": "."
       },
       "notes": "Public capability package."
     },
@@ -108,9 +115,10 @@
       "classification": "public-packable",
       "packable": true,
       "publishable": true,
+      "releaseGroup": "platform",
       "origin": {
         "kind": "existing-repo",
-        "sourcePath": "C:/src/incursa/platform"
+        "sourcePath": "."
       },
       "notes": "Public capability package."
     },
@@ -122,9 +130,10 @@
       "classification": "public-packable",
       "packable": true,
       "publishable": true,
+      "releaseGroup": "platform",
       "origin": {
         "kind": "existing-repo",
-        "sourcePath": "C:/src/incursa/platform"
+        "sourcePath": "."
       },
       "notes": "Public capability package."
     },
@@ -136,6 +145,7 @@
       "classification": "public-packable",
       "packable": true,
       "publishable": true,
+      "releaseGroup": "platform",
       "origin": {
         "kind": "imported-repo",
         "sourcePath": "C:/src/incursa/integrations-postmark"
@@ -150,6 +160,7 @@
       "classification": "public-packable",
       "packable": true,
       "publishable": true,
+      "releaseGroup": "platform",
       "origin": {
         "kind": "imported-repo",
         "sourcePath": "C:/src/incursa/integrations-postmark"
@@ -164,9 +175,10 @@
       "classification": "public-packable",
       "packable": true,
       "publishable": true,
+      "releaseGroup": "platform",
       "origin": {
         "kind": "existing-repo",
-        "sourcePath": "C:/src/incursa/platform"
+        "sourcePath": "."
       },
       "notes": "Public capability package."
     },
@@ -178,9 +190,10 @@
       "classification": "public-packable",
       "packable": true,
       "publishable": true,
+      "releaseGroup": "platform",
       "origin": {
         "kind": "existing-repo",
-        "sourcePath": "C:/src/incursa/platform"
+        "sourcePath": "."
       },
       "notes": "Hosting adapter or ASP.NET Core integration package."
     },
@@ -192,9 +205,10 @@
       "classification": "public-packable",
       "packable": true,
       "publishable": true,
+      "releaseGroup": "platform",
       "origin": {
         "kind": "existing-repo",
-        "sourcePath": "C:/src/incursa/platform"
+        "sourcePath": "."
       },
       "notes": "Public capability package."
     },
@@ -206,9 +220,10 @@
       "classification": "public-packable",
       "packable": true,
       "publishable": true,
+      "releaseGroup": "platform",
       "origin": {
         "kind": "existing-repo",
-        "sourcePath": "C:/src/incursa/platform"
+        "sourcePath": "."
       },
       "notes": "Public capability package."
     },
@@ -220,9 +235,10 @@
       "classification": "public-packable",
       "packable": true,
       "publishable": true,
+      "releaseGroup": "platform",
       "origin": {
         "kind": "existing-repo",
-        "sourcePath": "C:/src/incursa/platform"
+        "sourcePath": "."
       },
       "notes": "Public capability package."
     },
@@ -234,6 +250,7 @@
       "classification": "transfer-staged",
       "packable": false,
       "publishable": false,
+      "releaseGroup": null,
       "origin": {
         "kind": "imported-repo",
         "sourcePath": "C:/src/incursa/integrations-public"
@@ -248,9 +265,10 @@
       "classification": "public-packable",
       "packable": true,
       "publishable": true,
+      "releaseGroup": "platform",
       "origin": {
         "kind": "existing-repo",
-        "sourcePath": "C:/src/incursa/platform"
+        "sourcePath": "."
       },
       "notes": "Hosting adapter or ASP.NET Core integration package."
     },
@@ -262,9 +280,10 @@
       "classification": "public-packable",
       "packable": true,
       "publishable": true,
+      "releaseGroup": "platform",
       "origin": {
         "kind": "existing-repo",
-        "sourcePath": "C:/src/incursa/platform"
+        "sourcePath": "."
       },
       "notes": "Hosting adapter or ASP.NET Core integration package."
     },
@@ -276,9 +295,10 @@
       "classification": "public-packable",
       "packable": true,
       "publishable": true,
+      "releaseGroup": "platform",
       "origin": {
         "kind": "existing-repo",
-        "sourcePath": "C:/src/incursa/platform"
+        "sourcePath": "."
       },
       "notes": "Hosting adapter or ASP.NET Core integration package."
     },
@@ -290,9 +310,10 @@
       "classification": "public-packable",
       "packable": true,
       "publishable": true,
+      "releaseGroup": "platform",
       "origin": {
         "kind": "existing-repo",
-        "sourcePath": "C:/src/incursa/platform"
+        "sourcePath": "."
       },
       "notes": "Hosting adapter or ASP.NET Core integration package."
     },
@@ -304,9 +325,10 @@
       "classification": "public-packable",
       "packable": true,
       "publishable": true,
+      "releaseGroup": "platform",
       "origin": {
         "kind": "existing-repo",
-        "sourcePath": "C:/src/incursa/platform"
+        "sourcePath": "."
       },
       "notes": "Public capability package."
     },
@@ -318,9 +340,10 @@
       "classification": "public-packable",
       "packable": true,
       "publishable": true,
+      "releaseGroup": "platform",
       "origin": {
         "kind": "existing-repo",
-        "sourcePath": "C:/src/incursa/platform"
+        "sourcePath": "."
       },
       "notes": "Public capability package."
     },
@@ -332,9 +355,10 @@
       "classification": "public-packable",
       "packable": true,
       "publishable": true,
+      "releaseGroup": "platform",
       "origin": {
         "kind": "existing-repo",
-        "sourcePath": "C:/src/incursa/platform"
+        "sourcePath": "."
       },
       "notes": "Public capability package."
     },
@@ -346,6 +370,7 @@
       "classification": "transfer-staged",
       "packable": false,
       "publishable": false,
+      "releaseGroup": null,
       "origin": {
         "kind": "imported-repo",
         "sourcePath": "C:/src/incursa/integrations-public"
@@ -360,6 +385,7 @@
       "classification": "transfer-staged",
       "packable": false,
       "publishable": false,
+      "releaseGroup": null,
       "origin": {
         "kind": "imported-repo",
         "sourcePath": "C:/src/incursa/integrations-public"
@@ -374,9 +400,10 @@
       "classification": "public-packable",
       "packable": true,
       "publishable": true,
+      "releaseGroup": "platform",
       "origin": {
         "kind": "existing-repo",
-        "sourcePath": "C:/src/incursa/platform"
+        "sourcePath": "."
       },
       "notes": "Public capability package."
     },
@@ -388,9 +415,10 @@
       "classification": "public-packable",
       "packable": true,
       "publishable": true,
+      "releaseGroup": "platform",
       "origin": {
         "kind": "existing-repo",
-        "sourcePath": "C:/src/incursa/platform"
+        "sourcePath": "."
       },
       "notes": "Hosting adapter or ASP.NET Core integration package."
     },
@@ -402,9 +430,10 @@
       "classification": "public-packable",
       "packable": true,
       "publishable": true,
+      "releaseGroup": "platform",
       "origin": {
         "kind": "existing-repo",
-        "sourcePath": "C:/src/incursa/platform"
+        "sourcePath": "."
       },
       "notes": "Public capability package."
     },
@@ -416,9 +445,10 @@
       "classification": "public-packable",
       "packable": true,
       "publishable": true,
+      "releaseGroup": "platform",
       "origin": {
         "kind": "existing-repo",
-        "sourcePath": "C:/src/incursa/platform"
+        "sourcePath": "."
       },
       "notes": "Core durable processing abstractions and orchestration."
     },
@@ -430,9 +460,10 @@
       "classification": "test-only",
       "packable": false,
       "publishable": false,
+      "releaseGroup": null,
       "origin": {
         "kind": "existing-repo",
-        "sourcePath": "C:/src/incursa/platform"
+        "sourcePath": "."
       },
       "notes": "Automated test project."
     },
@@ -444,9 +475,10 @@
       "classification": "test-only",
       "packable": false,
       "publishable": false,
+      "releaseGroup": null,
       "origin": {
         "kind": "existing-repo",
-        "sourcePath": "C:/src/incursa/platform"
+        "sourcePath": "."
       },
       "notes": "Automated test project."
     },
@@ -458,9 +490,10 @@
       "classification": "test-only",
       "packable": false,
       "publishable": false,
+      "releaseGroup": null,
       "origin": {
         "kind": "existing-repo",
-        "sourcePath": "C:/src/incursa/platform"
+        "sourcePath": "."
       },
       "notes": "Automated test project."
     },
@@ -472,9 +505,10 @@
       "classification": "test-only",
       "packable": false,
       "publishable": false,
+      "releaseGroup": null,
       "origin": {
         "kind": "existing-repo",
-        "sourcePath": "C:/src/incursa/platform"
+        "sourcePath": "."
       },
       "notes": "Automated test project."
     },
@@ -486,9 +520,10 @@
       "classification": "test-only",
       "packable": false,
       "publishable": false,
+      "releaseGroup": null,
       "origin": {
         "kind": "existing-repo",
-        "sourcePath": "C:/src/incursa/platform"
+        "sourcePath": "."
       },
       "notes": "Automated test project."
     },
@@ -500,6 +535,7 @@
       "classification": "test-only",
       "packable": false,
       "publishable": false,
+      "releaseGroup": null,
       "origin": {
         "kind": "imported-repo",
         "sourcePath": "C:/src/incursa/integrations-public"
@@ -514,9 +550,10 @@
       "classification": "test-only",
       "packable": false,
       "publishable": false,
+      "releaseGroup": null,
       "origin": {
         "kind": "existing-repo",
-        "sourcePath": "C:/src/incursa/platform"
+        "sourcePath": "."
       },
       "notes": "Automated test project."
     },
@@ -528,9 +565,10 @@
       "classification": "test-only",
       "packable": false,
       "publishable": false,
+      "releaseGroup": null,
       "origin": {
         "kind": "existing-repo",
-        "sourcePath": "C:/src/incursa/platform"
+        "sourcePath": "."
       },
       "notes": "Automated test project."
     },
@@ -542,6 +580,7 @@
       "classification": "test-only",
       "packable": false,
       "publishable": false,
+      "releaseGroup": null,
       "origin": {
         "kind": "imported-repo",
         "sourcePath": "C:/src/incursa/integrations-public"
@@ -556,6 +595,7 @@
       "classification": "test-only",
       "packable": false,
       "publishable": false,
+      "releaseGroup": null,
       "origin": {
         "kind": "imported-repo",
         "sourcePath": "C:/src/incursa/integrations-public"
@@ -570,9 +610,10 @@
       "classification": "test-only",
       "packable": false,
       "publishable": false,
+      "releaseGroup": null,
       "origin": {
         "kind": "existing-repo",
-        "sourcePath": "C:/src/incursa/platform"
+        "sourcePath": "."
       },
       "notes": "Automated test project."
     },
@@ -584,9 +625,10 @@
       "classification": "test-only",
       "packable": false,
       "publishable": false,
+      "releaseGroup": null,
       "origin": {
         "kind": "existing-repo",
-        "sourcePath": "C:/src/incursa/platform"
+        "sourcePath": "."
       },
       "notes": "Automated test project."
     },
@@ -598,9 +640,10 @@
       "classification": "public-packable",
       "packable": true,
       "publishable": true,
+      "releaseGroup": "test-support",
       "origin": {
         "kind": "existing-repo",
-        "sourcePath": "C:/src/incursa/platform"
+        "sourcePath": "."
       },
       "notes": "Reusable test harness package consumed by downstream provider and integration test projects."
     },
@@ -612,9 +655,10 @@
       "classification": "test-only",
       "packable": false,
       "publishable": false,
+      "releaseGroup": null,
       "origin": {
         "kind": "existing-repo",
-        "sourcePath": "C:/src/incursa/platform"
+        "sourcePath": "."
       },
       "notes": "Automated test project."
     },
@@ -626,9 +670,10 @@
       "classification": "test-only",
       "packable": false,
       "publishable": false,
+      "releaseGroup": null,
       "origin": {
         "kind": "existing-repo",
-        "sourcePath": "C:/src/incursa/platform"
+        "sourcePath": "."
       },
       "notes": "Automated test project."
     },
@@ -640,9 +685,10 @@
       "classification": "test-only",
       "packable": false,
       "publishable": false,
+      "releaseGroup": null,
       "origin": {
         "kind": "existing-repo",
-        "sourcePath": "C:/src/incursa/platform"
+        "sourcePath": "."
       },
       "notes": "Automated test project."
     },
@@ -654,6 +700,7 @@
       "classification": "transfer-staged",
       "packable": false,
       "publishable": false,
+      "releaseGroup": null,
       "origin": {
         "kind": "imported-repo",
         "sourcePath": "C:/src/incursa/integrations-public"
@@ -668,9 +715,10 @@
       "classification": "tool-only",
       "packable": true,
       "publishable": true,
+      "releaseGroup": "observability-tools",
       "origin": {
         "kind": "existing-repo",
-        "sourcePath": "C:/src/incursa/platform"
+        "sourcePath": "."
       },
       "notes": "Tooling/analyzer package intentionally shipped from this repository."
     },
@@ -682,9 +730,10 @@
       "classification": "tool-only",
       "packable": true,
       "publishable": true,
+      "releaseGroup": "prose-tools",
       "origin": {
         "kind": "existing-repo",
-        "sourcePath": "C:/src/incursa/platform"
+        "sourcePath": "."
       },
       "notes": "Tooling/analyzer package intentionally shipped from this repository."
     },
@@ -696,9 +745,10 @@
       "classification": "tool-only",
       "packable": true,
       "publishable": true,
+      "releaseGroup": "testdocs-tools",
       "origin": {
         "kind": "existing-repo",
-        "sourcePath": "C:/src/incursa/platform"
+        "sourcePath": "."
       },
       "notes": "Tooling/analyzer package intentionally shipped from this repository."
     },
@@ -710,9 +760,10 @@
       "classification": "tool-only",
       "packable": true,
       "publishable": true,
+      "releaseGroup": "testdocs-tools",
       "origin": {
         "kind": "existing-repo",
-        "sourcePath": "C:/src/incursa/platform"
+        "sourcePath": "."
       },
       "notes": "Tooling/analyzer package intentionally shipped from this repository."
     }
