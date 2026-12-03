@@ -35,6 +35,7 @@ Core and capabilities:
 - `Incursa.Platform.Access`
 - `Incursa.Platform.Audit`
 - `Incursa.Platform.Correlation`
+- `Incursa.Platform.Contracts`
 - `Incursa.Platform.CustomDomains`
 - `Incursa.Platform.Dns`
 - `Incursa.Platform.Email`
