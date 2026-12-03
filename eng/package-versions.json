@@ -126,6 +126,11 @@
       "version": "6.0.8"
     },
     {
+      "packageId": "Incursa.Platform.Provenance",
+      "projectPath": "src/Incursa.Platform.Provenance/Incursa.Platform.Provenance.csproj",
+      "version": "6.0.1"
+    },
+    {
       "packageId": "Incursa.Platform.Storage",
       "projectPath": "src/Incursa.Platform.Storage/Incursa.Platform.Storage.csproj",
       "version": "6.0.9"

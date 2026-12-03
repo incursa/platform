@@ -26,6 +26,7 @@
     <Project Path="src/Incursa.Platform.Modularity/Incursa.Platform.Modularity.csproj" />
     <Project Path="src/Incursa.Platform.Observability/Incursa.Platform.Observability.csproj" />
     <Project Path="src/Incursa.Platform.Operations/Incursa.Platform.Operations.csproj" />
+    <Project Path="src/Incursa.Platform.Provenance/Incursa.Platform.Provenance.csproj" />
     <Project Path="src/Incursa.Platform.Storage/Incursa.Platform.Storage.csproj" />
     <Project Path="src/Incursa.Platform.Webhooks/Incursa.Platform.Webhooks.csproj" />
   </Folder>
@@ -57,6 +58,7 @@
     <Project Path="tests/Incursa.Platform.HealthProbe.Tests/Incursa.Platform.HealthProbe.Tests.csproj" />
     <Project Path="tests/Incursa.Platform.Observability.Tests/Incursa.Platform.Observability.Tests.csproj" />
     <Project Path="tests/Incursa.Platform.Operations.Tests/Incursa.Platform.Operations.Tests.csproj" />
+    <Project Path="tests/Incursa.Platform.Provenance.Tests/Incursa.Platform.Provenance.Tests.csproj" />
     <Project Path="tests/Incursa.Platform.Storage.Tests/Incursa.Platform.Storage.Tests.csproj" />
     <Project Path="tests/Incursa.Platform.Tests/Incursa.Platform.Tests.csproj" />
     <Project Path="tests/Incursa.Platform.TestUtilities/Incursa.Platform.TestUtilities.csproj" />

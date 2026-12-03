@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T22:43:05.3292006-07:00",
+  "generatedAt": "2026-12-03T06:39:09.5393569-07:00",
   "generatedBy": "eng/Generate-PackageCatalog.ps1",
   "projects": [
     {
@@ -393,6 +393,21 @@
       "notes": "Provider source transferred from integrations-public; packing and publication remain blocked pending epoch selection, PF-M3.1 qualification, and owner approval."
     },
     {
+      "projectPath": "src/Incursa.Platform.Provenance/Incursa.Platform.Provenance.csproj",
+      "packageId": "Incursa.Platform.Provenance",
+      "zone": "src",
+      "category": "capabilities",
+      "classification": "public-packable",
+      "packable": true,
+      "publishable": true,
+      "releaseGroup": "platform",
+      "origin": {
+        "kind": "existing-repo",
+        "sourcePath": "."
+      },
+      "notes": "Public capability package."
+    },
+    {
       "projectPath": "src/Incursa.Platform.SqlServer/Incursa.Platform.SqlServer.csproj",
       "packageId": "Incursa.Platform.SqlServer",
       "zone": "src",
@@ -614,6 +629,21 @@
       "origin": {
         "kind": "imported-repo",
         "sourcePath": "C:/src/incursa/integrations-public"
+      },
+      "notes": "Automated test project."
+    },
+    {
+      "projectPath": "tests/Incursa.Platform.Provenance.Tests/Incursa.Platform.Provenance.Tests.csproj",
+      "packageId": "Incursa.Platform.Provenance.Tests",
+      "zone": "tests",
+      "category": "tests",
+      "classification": "test-only",
+      "packable": false,
+      "publishable": false,
+      "releaseGroup": null,
+      "origin": {
+        "kind": "existing-repo",
+        "sourcePath": "."
       },
       "notes": "Automated test project."
     },

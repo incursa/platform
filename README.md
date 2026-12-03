@@ -46,6 +46,7 @@ Core and capabilities:
 - `Incursa.Platform.Modularity`
 - `Incursa.Platform.Observability`
 - `Incursa.Platform.Operations`
+- `Incursa.Platform.Provenance`
 - `Incursa.Platform.Storage`
 - `Incursa.Platform.Webhooks`
 

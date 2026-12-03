@@ -49,6 +49,10 @@ and a dedicated migration identity.
 - `Incursa.Platform.Operations` owns the provider-neutral transaction-enlistable
   operation record contract for scoped identity, versioned fingerprint, and
   retained outcome. Product libraries retain their own domain semantics.
+- `Incursa.Platform.Provenance` composes Audit, Correlation, Contracts, and
+  Operations identities into validated evidence chains. It does not replace
+  any of those authorities or prescribe storage, hashing, authorization, or
+  retention policy.
 - `Incursa.Platform.Audit` owns the validated `incursa.audit.v1` envelope and
   transaction-enlistable local audit writer contract. WorkOS remains a
   secondary projection; applications own authorization and governance policy.
@@ -73,6 +77,7 @@ Core and capabilities:
 - `src/Incursa.Platform.Modularity/`
 - `src/Incursa.Platform.Observability/`
 - `src/Incursa.Platform.Operations/`
+- `src/Incursa.Platform.Provenance/`
 - `src/Incursa.Platform.Storage/`
 - `src/Incursa.Platform.Webhooks/`
 
